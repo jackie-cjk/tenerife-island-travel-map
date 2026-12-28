@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="特内里费岛交互地图：住宿、泰德峰、Masca、观星、龙血树与2 月 2–6 日五天四晚自驾行程。"><title>特内里费 · 全岛旅行地图</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
-:root{color-scheme:light;--ink:#183434;--muted:#586f6e;--ocean:#0a3f48;--paper:#f6f6f0;--line:#d7e0d9;--green:#286c56;--sand:#f6d9aa;--rust:#a25238}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}a{color:#1d655b;text-underline-offset:4px}button{font:inherit;cursor:pointer}header{background:var(--ocean);color:#f0f2ed;padding:32px max(24px,calc((100vw - 1120px)/2)) 30px;position:relative;overflow:hidden}header:after{content:"";position:absolute;inset:auto -5% -85% 45%;width:70%;aspect-ratio:1;border:1px solid #e0ce9f40;border-radius:50%;box-shadow:0 0 0 24px #e0ce9f12,0 0 0 62px #e0ce9f0e,0 0 0 108px #e0ce9f0a;pointer-events:none}.brand{font:600 13px/1.4 system-ui;letter-spacing:.24em;text-transform:uppercase;color:#ebc991}h1{margin:14px 0 4px;line-height:1.1;font-size:clamp(34px,6vw,66px);letter-spacing:-.03em}header p{margin:10px 0;color:#d0e2df;max-width:660px}nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}nav a{color:#fff;text-decoration:none;border-bottom:1px solid #9bc5bc;padding:5px 0}nav a:hover{color:#efcc98}main{max-width:1160px;margin:auto;padding:28px 20px 60px}section{margin-bottom:40px;scroll-margin-top:14px}h2{font-size:clamp(23px,3vw,32px);line-height:1.3;margin:0 0 7px}h3{margin:0 0 6px;font-size:19px}p{margin:0 0 12px}.sub{color:var(--muted);margin-bottom:15px}.mapgrid{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(250px,1fr);gap:12px}.mapwrap{min-width:0;position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#c4dfe3;min-height:530px}#map{width:100%;height:100%;min-height:530px;z-index:1}#fallback{width:100%;height:100%;position:absolute;inset:0}#map:not(.leaflet-container){display:none}#map-note{position:absolute;z-index:2;bottom:8px;left:9px;background:#fffdf6e8;border-radius:6px;padding:4px 8px;font-size:12px;pointer-events:none}.sidebar{border:1px solid var(--line);background:#fff;border-radius:16px;padding:12px;max-height:530px;overflow:auto}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.filters button,.reset{border:1px solid #b9cbc5;padding:6px 11px;border-radius:30px;color:#215449;background:#fff;font-size:14px}.filters button[aria-pressed=true]{background:#205f50;color:white;border-color:#205f50}.loc{display:block;text-align:left;background:#fff;border:none;border-bottom:1px solid #e4e9e2;padding:9px 6px;color:var(--ink);width:100%}.loc:hover,.loc.selected{background:#ecf4ec}.loc strong{font-size:15px;display:block}.loc span{font-size:13px;color:var(--muted)}.badge{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:white;font-weight:700;margin-right:6px;vertical-align:middle}.mapicon{border-radius:50%;border:2px solid #fff;box-shadow:0 2px 5px #0005;display:grid;place-items:center;color:white;font-size:14px;font-weight:800}.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--muted);margin:11px 0}.legend .badge{width:12px;height:12px}.detail{margin-top:12px;border-left:4px solid #286c56;padding:14px 17px;background:#fff;border-radius:0 8px 8px 0;min-height:94px}.detail a{display:inline-block;margin-right:14px}.tablewrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);background:#fff;border-radius:12px}table{width:100%;border-collapse:collapse;text-align:left;min-width:520px}th,td{padding:11px 14px;border-bottom:1px solid #e3e9e1}th{font-size:14px;color:#fff;background:#285d56}tbody tr:last-child td{border-bottom:none}tbody tr:nth-child(even){background:#f5f8f3}.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.day{border:1px solid var(--line);border-radius:14px;background:#fff;padding:20px;position:relative}.day{grid-column:1/-1;scroll-margin-top:12px;min-width:0}#feb03,#feb05{border-color:#83b09a}.schedule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 24px}.schedule strong{display:block;color:var(--green)}.masca-note p{margin:6px 0 10px}#feb04{border-color:#dfc9a9}.date{font-size:14px;letter-spacing:.12em;font-weight:700;color:var(--rust);margin:0 0 6px}.day ul{padding-left:21px;margin:8px 0 12px}.day li{margin:5px 0}.tag{display:inline-block;border-radius:20px;background:#e1eee5;color:#255141;padding:4px 10px;font-size:14px;margin:0 0 8px}.info{background:#e6eee7;padding:16px 20px;border-radius:12px;margin-top:14px}.hotels{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.hotel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.links{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.links a{background:#fff;border:1px solid var(--line);padding:12px 15px;border-radius:8px;text-decoration:none}.links a:hover{border-color:#286c56}footer{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:14px}.leaflet-popup-content{font-size:14px;line-height:1.5}.leaflet-popup-content strong{font-size:15px}.leaflet-popup-content a{color:#256651}.pin{cursor:pointer}.pin:focus-visible{outline:2px solid #0a3f48}
+:root{color-scheme:light;--ink:#183434;--muted:#586f6e;--ocean:#0a3f48;--paper:#f6f6f0;--line:#d7e0d9;--green:#286c56;--sand:#f6d9aa;--rust:#a25238}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}a{color:#1d655b;text-underline-offset:4px}button{font:inherit;cursor:pointer}header{background:var(--ocean);color:#f0f2ed;padding:32px max(24px,calc((100vw - 1120px)/2)) 30px;position:relative;overflow:hidden}header:after{content:"";position:absolute;inset:auto -5% -85% 45%;width:70%;aspect-ratio:1;border:1px solid #e0ce9f40;border-radius:50%;box-shadow:0 0 0 24px #e0ce9f12,0 0 0 62px #e0ce9f0e,0 0 0 108px #e0ce9f0a;pointer-events:none}.brand{font:600 13px/1.4 system-ui;letter-spacing:.24em;text-transform:uppercase;color:#ebc991}h1{margin:14px 0 4px;line-height:1.1;font-size:clamp(34px,6vw,66px);letter-spacing:-.03em}header p{margin:10px 0;color:#d0e2df;max-width:660px}nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}nav a{color:#fff;text-decoration:none;border-bottom:1px solid #9bc5bc;padding:5px 0}nav a:hover{color:#efcc98}main{max-width:1160px;margin:auto;padding:28px 20px 60px}section{margin-bottom:40px;scroll-margin-top:14px}h2{font-size:clamp(23px,3vw,32px);line-height:1.3;margin:0 0 7px}h3{margin:0 0 6px;font-size:19px}p{margin:0 0 12px}.sub{color:var(--muted);margin-bottom:15px}.mapgrid{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(250px,1fr);gap:12px}.mapwrap{min-width:0;position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#c4dfe3;min-height:530px}#map{width:100%;height:100%;min-height:530px;z-index:1}#fallback{width:100%;height:100%;position:absolute;inset:0}#map:not(.leaflet-container){display:none}#map-note{position:absolute;z-index:2;bottom:8px;left:9px;background:#fffdf6e8;border-radius:6px;padding:4px 8px;font-size:12px;pointer-events:none}.sidebar{border:1px solid var(--line);background:#fff;border-radius:16px;padding:12px;max-height:530px;overflow:auto}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.filters button,.reset{border:1px solid #b9cbc5;padding:6px 11px;border-radius:30px;color:#215449;background:#fff;font-size:14px}.filters button[aria-pressed=true]{background:#205f50;color:white;border-color:#205f50}.loc{display:block;text-align:left;background:#fff;border:none;border-bottom:1px solid #e4e9e2;padding:9px 6px;color:var(--ink);width:100%}.loc:hover,.loc.selected{background:#ecf4ec}.loc strong{font-size:15px;display:block}.loc span{font-size:13px;color:var(--muted)}.badge{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:white;font-weight:700;margin-right:6px;vertical-align:middle}.mapicon{border-radius:50%;border:2px solid #fff;box-shadow:0 2px 5px #0005;display:grid;place-items:center;color:white;font-size:14px;font-weight:800}.detail{margin-top:12px;border-left:4px solid #286c56;padding:14px 17px;background:#fff;border-radius:0 8px 8px 0;min-height:94px}.detail a{display:inline-block;margin-right:14px}.tablewrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);background:#fff;border-radius:12px}table{width:100%;border-collapse:collapse;text-align:left;min-width:520px}th,td{padding:11px 14px;border-bottom:1px solid #e3e9e1}th{font-size:14px;color:#fff;background:#285d56}tbody tr:last-child td{border-bottom:none}tbody tr:nth-child(even){background:#f5f8f3}.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.day{border:1px solid var(--line);border-radius:14px;background:#fff;padding:20px;position:relative}.day{grid-column:1/-1;scroll-margin-top:12px;min-width:0}#feb03,#feb05{border-color:#83b09a}.schedule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 24px}.schedule strong{display:block;color:var(--green)}.masca-note p{margin:6px 0 10px}#feb04{border-color:#dfc9a9}.date{font-size:14px;letter-spacing:.12em;font-weight:700;color:var(--rust);margin:0 0 6px}.day ul{padding-left:21px;margin:8px 0 12px}.day li{margin:5px 0}.tag{display:inline-block;border-radius:20px;background:#e1eee5;color:#255141;padding:4px 10px;font-size:14px;margin:0 0 8px}.info{background:#e6eee7;padding:16px 20px;border-radius:12px;margin-top:14px}.hotels{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.hotel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.links{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.links a{background:#fff;border:1px solid var(--line);padding:12px 15px;border-radius:8px;text-decoration:none}.links a:hover{border-color:#286c56}footer{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:14px}.leaflet-popup-content{font-size:14px;line-height:1.5}.leaflet-popup-content strong{font-size:15px}.leaflet-popup-content a{color:#256651}.pin{cursor:pointer}.pin:focus-visible{outline:2px solid #0a3f48}
 .day h3{font-size:clamp(1.2rem,2.8vw,1.55rem);line-height:1.4}
 .day .date{letter-spacing:.07em}.day .tag+.tag{margin-left:4px}
 .trip-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 15px;margin:12px 0}
@@ -26,30 +26,133 @@
 .mapicon{position:relative}
 .leader{position:absolute;left:15px;top:14px;height:2px;transform-origin:0 50%;box-shadow:0 0 0 1px white;pointer-events:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-#trip-note{margin:-2px 0 12px;padding:10px 14px;border-left:4px solid #a25238;background:#fff;border-radius:0 8px 8px 0;font-size:.94rem}
-#trip-note a{margin-left:8px;font-weight:600;white-space:nowrap}
-.filters button[data-filter^=feb]{border-color:#b36447;color:#8e4528}
-.filters button[data-filter^=feb][aria-pressed=true]{background:#91472d;color:white}
+[hidden]{display:none!important}
+.date-picker{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}
+.date-picker button{display:flex;gap:10px;align-items:center;justify-content:center;min-height:58px;border-radius:10px;background:#fff;border:1px solid #bccfc6;color:#214d46;padding:9px 4px;line-height:1.35;transition:background .15s}
+.date-picker button strong{font-weight:650;font-size:1.02rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.date-picker button span{font-size:.93rem;color:#4c6b67}
+.date-picker button:hover,.airport-choice button:hover,.filters button:hover{border-color:#226857;background:#ecf3ec}
+.date-picker button[aria-pressed=true]{background:#145348;border-color:#145348;color:white}
+.date-picker button[aria-pressed=true] span{color:#ffdea2}
+button:focus-visible,a:focus-visible{outline:3px solid #bf662e;outline-offset:3px}
+#trip-note,.route-heading{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;margin:14px 0}
+.journey{display:grid;gap:4px}
+.journey strong,.route-heading h3{font-size:1.16rem;line-height:1.4;margin:0}
+.trip-jumps{display:flex;gap:16px;align-items:center;font-weight:600;font-size:.94rem;white-space:nowrap}
+.trip-jumps a{padding:4px 0}
+#trip-key{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;font-size:.91rem;color:#4b6360}
+#trip-key span{display:inline-flex;align-items:center;gap:6px}
+#trip-key i{width:22px;border-top:3px solid var(--stroke)}
+#trip-key .other{border-top-style:dashed}
+.airport-choice{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0;color:#344f4c;font-size:.92rem}
+.airport-choice button{background:white;border:1px solid #b7cbc6;border-radius:8px;padding:6px 12px;color:#1d584e;line-height:1.5}
+.airport-choice button[aria-pressed=true]{background:#dcece3;border-color:#276756;box-shadow:inset 0 0 0 1px #276756;color:#144b40;font-weight:600}
+.airport-choice small{color:var(--muted);font-size:.875rem}
+.filters{padding-top:10px;border-top:1px solid #d7e0d9;align-items:center}
+.filters button{background:transparent;padding:5px 12px}
+.filters .reset{border:none;text-decoration:underline;text-underline-offset:4px;margin-left:auto}
 #map-note{bottom:24px}.mapwrap .leaflet-control-attribution{font-size:11px}
+#route-tip{font-size:.94rem;line-height:1.6;color:#395953;margin:12px 0 0;border-left:3px solid #928064;padding:3px 12px}
+#routes td:first-child{font-weight:550}
+#routes td:nth-child(2){color:#1c6256}
+#routes th:not(:first-child),#routes td:nth-child(3){white-space:nowrap}
+#routes td{font-variant-numeric:tabular-nums}
+#routes table{min-width:0}
+#routes .tablewrap{overflow:hidden}
+#routes tr:nth-child(odd){background:#fff}
+#routes tr:nth-child(even){background:#f3f7f3}
+@media(max-width:950px){
+ .date-picker button{flex-direction:column;gap:3px}
+}
+@media(max-width:740px){
+ .date-picker{gap:5px;margin:10px 0 14px}
+ .date-picker button{border-radius:8px;padding:9px 1px;min-height:61px}
+ .date-picker button strong{font-size:.95rem}
+ .date-picker button span{font-size:.875rem}
+ .filters{gap:6px}
+ .filters button{padding:6px 10px}
+ .filters .reset{margin-left:0}
+ .journey strong,.route-heading h3{font-size:1.08rem}
+ #trip-note,.route-heading{gap:5px;margin:10px 0 12px}
+ #trip-key{gap:5px 10px}
+ .airport-choice{gap:6px 8px}
+ .airport-choice button{padding:7px 9px;font-size:.9rem}
+ #routes table,#routebody{display:block;width:100%}
+ #routes thead{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
+ #routebody tr{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 14px;padding:13px 14px;border-bottom:1px solid var(--line)}
+ #routebody tr:last-child{border-bottom:0}
+ #routebody td{padding:0;border:none;font-size:.935rem;line-height:1.45}
+ #routebody td:first-child{flex-basis:100%;font-size:1rem;font-weight:600}
+ #routebody td:nth-child(2){font-weight:600}
+}
+@media(max-width:365px){
+ .date-picker button strong{font-size:.88rem}
+ .date-picker{gap:4px}
+ .airport-choice{gap:6px}
+ .airport-choice button{padding:6px}
+}
+/* The region buttons also serve as the marker legend. */
+.filters{padding:0;border-top:0;margin:0;gap:7px}
+.filters [data-filter]::before{content:"";display:inline-block;background:var(--dot);width:10px;height:10px;border-radius:50%;margin-right:6px;box-shadow:0 0 0 1px #fff9}
+.filters [data-filter="all"]::before{display:none}
+.filters [data-filter="teide"]{--dot:#77529d}
+.filters [data-filter="airport"]{--dot:#326e9f}
+.filters [data-filter="north"]{--dot:#a65d34}
+.filters [data-filter="coast"]{--dot:#237766}
+.mapgrid{grid-template-areas:"map list" "map details" "legend legend";grid-template-columns:minmax(0,2.2fr) minmax(280px,1fr);grid-template-rows:minmax(0,1fr) auto auto;height:590px}
+.mapwrap{grid-area:map}
+.sidebar{grid-area:list;min-height:0;max-height:none}
+.detail{grid-area:details;margin:0;border-block:1px solid var(--line);border-right:1px solid var(--line);padding:15px 16px}
+.detail h3{font-size:1.08rem}
+.detail p{font-size:.955rem;margin-bottom:8px}
+.detail a{font-size:.94rem}
+.filters{grid-area:legend}
+@media(max-width:840px){
+  .mapgrid{height:auto;grid-template-columns:1fr;grid-template-rows:auto;grid-template-areas:"map" "legend" "list" "details"}
+  .mapwrap,#map{min-height:380px;height:clamp(380px,52svh,460px)}
+  .sidebar{max-height:245px}
+  .filters{gap:6px}
+  .filters button{padding:5px 8px}
+  .filters .reset{margin-left:0}
+  .journey{gap:6px}
+  .airport-choice{margin:10px 0 12px}
+  #trip-key{font-size:.88rem}
+}
+@media print{.date-picker button:not([aria-pressed=true]),.trip-jumps,.airport-choice button[aria-pressed=false]{display:none}}
 @media(max-width:740px){header{padding:28px 20px 22px}main{padding:20px 14px 40px}.mapgrid{grid-template-columns:1fr}.mapwrap,#map{height:430px;min-height:430px}.sidebar{max-height:245px}.days,.hotels,.links,.schedule,.stages{grid-template-columns:1fr}.stages div{padding:10px 12px}.stages b{font-size:1rem}.day .tag+.tag{margin-left:0}.trip-links{gap:11px 14px}.day .schedule{gap:11px}.day .info{padding:14px}nav{gap:8px 14px}.day{padding:16px}section{margin-bottom:30px}th,td{padding:9px 11px}}
 @media print{header{background:#fff;color:#183434;padding:10px 0}header p,.brand{color:#183434}nav,.filters,.reset{display:none}.mapgrid{grid-template-columns:2fr 1fr}.mapwrap,#map{height:350px;min-height:350px}.sidebar{max-height:350px}.days{display:block}.day{margin-bottom:16px}.schedule li,.stages,.hotel{break-inside:avoid}main{padding:0}}
 </style>
 </head>
 <body>
-<header><div class="brand">TENERIFE · CANARY ISLANDS</div><h1>特内里费<br>全岛旅行地图</h1><p>2 月 2–6 日 · 五天四晚，从西南海岸出发，走过峡谷、熔岩海岸与泰德峰。</p><nav aria-label="页面导航"><a href="#overview">全岛地图</a><a href="#routes">交通时间</a><a href="#itinerary">五日行程</a><a href="#feb03">3 日 · 峡谷</a><a href="#feb04">4 日 · 西北海岸</a><a href="#feb05">5 日 · 泰德峰</a><a href="#feb06">6 日 · 离岛</a><a href="#stay">住宿</a><a href="#book">预约入口</a></nav></header>
+<header><div class="brand">TENERIFE · CANARY ISLANDS</div><h1>特内里费<br>全岛旅行地图</h1><p>2 月 2–6 日 · 五天四晚，从西南海岸出发，走过峡谷、熔岩海岸与泰德峰。</p><nav aria-label="页面导航"><a href="#overview">每日路线</a><a href="#routes">交通与距离</a><a href="#itinerary">五日行程</a><a href="#feb02">2 日 · 抵达</a><a href="#feb03">3 日 · 峡谷</a><a href="#feb04">4 日 · 西北海岸</a><a href="#feb05">5 日 · 泰德峰</a><a href="#feb06">6 日 · 离岛</a><a href="#stay">住宿</a><a href="#book">预约入口</a></nav></header>
 <main>
-<section id="overview"><h2>探索全岛 · 18 个地点</h2><p class="sub">点编号查看地点，选「4 日自驾」或「5 日自驾」查看当天路线。棕色线表示行车路段，步行和缆车另见行程。</p>
-<div class="filters" aria-label="筛选地点"><button data-filter="all" aria-pressed="true">全部</button><button data-filter="coast" aria-pressed="false">西南海岸</button><button data-filter="north" aria-pressed="false">西北部</button><button data-filter="teide" aria-pressed="false">泰德火山</button><button data-filter="airport" aria-pressed="false">机场</button><button data-filter="feb04" aria-pressed="false">4 日自驾</button><button data-filter="feb05" aria-pressed="false">5 日自驾</button><button class="reset" id="reset">恢复全岛视野</button></div>
-<div id="trip-note" hidden aria-live="polite"></div>
-<div class="mapgrid"><div class="mapwrap"><svg id="fallback" viewBox="0 0 740 640" role="img" aria-label="特内里费地点经纬度示意图"></svg><div id="map" aria-label="特内里费交互地图"></div><div id="map-note">北 ↑ · 地图加载时显示坐标示意</div></div><div class="sidebar" id="locations" aria-label="地点列表"></div></div>
-<div class="legend"><span><i class="badge" style="background:#237766"></i>西南海岸</span><span><i class="badge" style="background:#a65d34"></i>西北部</span><span><i class="badge" style="background:#77529d"></i>泰德火山</span><span><i class="badge" style="background:#326e9f"></i>机场</span></div>
+<section id="overview">
+<h2>每日路线</h2><p class="sub">选日期看当天路线和交通，点编号看地点详情。</p>
+<div class="date-picker" id="map-days" role="group" aria-label="选择地图日期"></div>
+<div id="trip-note" aria-live="polite">
+  <div class="journey"><strong id="trip-title"></strong><span id="trip-key"></span></div>
+  <div class="trip-jumps"><a href="#routes">交通明细</a><a id="trip-plan" href="#feb02">当天行程</a></div>
+</div>
+<div class="airport-choice" id="map-airports" role="group" aria-label="更换地图机场" hidden></div>
+<div class="mapgrid"><div class="mapwrap"><svg id="fallback" viewBox="0 0 740 640" role="group" aria-label="特内里费地点经纬度示意图"></svg><div id="map" aria-label="特内里费交互地图"></div><div id="map-note">北 ↑ · 地图加载时显示坐标示意</div></div><div class="sidebar" id="locations" aria-label="地点列表"></div>
+<div class="filters" role="group" aria-label="按区域浏览">
+  <button data-filter="all" aria-pressed="false">全岛 18 处</button><button data-filter="coast" aria-pressed="false">西南海岸</button><button data-filter="north" aria-pressed="false">西北部</button><button data-filter="teide" aria-pressed="false">泰德火山</button><button data-filter="airport" aria-pressed="false">机场</button><button class="reset" id="reset">重置视野</button>
+</div>
 <div class="detail" id="detail" aria-live="polite"><h3>千年龙血树 · Icod de los Vinos</h3><p>4 日 14:00–15:15 参观龙血树，出园后返回丽思取行李，再到 Tivoli La Caleta 入住。</p><a href="https://www.google.com/maps/search/?api=1&query=Parque+del+Drago+Icod+de+los+Vinos" target="_blank" rel="noopener">打开地图导航</a></div>
+</div>
 </section>
-<section id="routes"><h2>交通与距离</h2><p class="sub">自驾栏为估算车程，不含停车、等候和游览。4 日、5 日的详细行程已另留山路和停车时间。</p><div class="tablewrap"><table><thead><tr><th>路线</th><th>方式</th><th>距离</th><th>耗时</th></tr></thead><tbody id="routebody"></tbody></table></div>
-<div class="info"><h3>Masca 交通闭环</h3><p>酒店自驾至 Santiago del Teide 指定停车区，徒步约10分钟到公交 4692 站，乘355前往 Masca 村（约20分钟）。峡谷步行约5公里、约4小时，下降约750米，至海湾乘船前往 Los Gigantes；再打车约22分钟或乘462/325公交返回停车区取车。徒步票与船票须配套预约；公交票上车购买并保留查验。勿开私家车到村口参加徒步。</p><a href="https://www.caminobarrancodemasca.com/en/masca/getting-here/" target="_blank" rel="noopener">官方交通与停车指南</a></div></section>
+<section id="routes">
+<h2>交通与距离</h2>
+<p class="sub">车程为估算值，不含停车、等候和游览时间。</p>
+<div class="date-picker" id="route-days" role="group" aria-label="选择交通日期"></div>
+<div class="airport-choice" id="table-airports" role="group" aria-label="更换交通机场" hidden></div>
+<div class="route-heading"><h3 aria-live="polite" id="route-title"></h3><div class="trip-jumps"><a href="#overview" id="go-map">看当天地图</a><a id="go-plan" href="#feb02">当天行程</a></div></div>
+<div class="tablewrap"><table aria-labelledby="route-title"><thead><tr><th scope="col">路线</th><th scope="col">方式</th><th scope="col">距离</th><th scope="col">耗时</th></tr></thead><tbody id="routebody"></tbody></table></div>
+<p id="route-tip"></p>
+<div id="masca-transfer" class="info" hidden><h3>Masca 交通闭环</h3><p>酒店自驾至 Santiago del Teide 指定停车区，徒步约10分钟到公交 4692 站，乘 355 路前往 Masca 村（约20分钟）。峡谷步行约5公里、约4小时，下降约750米，至海湾乘船前往 Los Gigantes；再打车约22分钟或乘462/325公交返回停车区取车。徒步票与船票须配套预约；公交票上车购买并保留查验。勿开私家车到村口参加徒步。</p><a href="https://www.caminobarrancodemasca.com/en/activities/booking/book-your-visit-to-the-masca-trail/" target="_blank" rel="noopener">官方交通与停车指南</a></div></section>
 <section id="itinerary"><h2>五日行程 · 2 月 2–6 日</h2><p class="sub">共四晚。2、3 日住 Abama，4、5 日按 Tivoli La Caleta 安排，6 日离岛。以下均为特内里费当地时间，2 月比北京时间慢 8 小时。</p><div class="days">
-<article class="day" id="feb02"><div class="date">02 FEB · 抵达</div><h3>西海岸住宿 + 专业观星</h3><span class="tag">Ritz-Carlton Abama</span><ul><li>抵达机场、取车、入住酒店。</li><li>18:30 左右出发，20:00 观星（建议场次，约1小时）。</li><li>实际集合点以观星团通知为准；若抵达较晚可改期。</li></ul><a href="https://www.teidestars.com/en/products/teide-stars-tour-en?variant=53629429678413" target="_blank" rel="noopener">Teide Stars 预约</a></article>
-<article class="day" id="feb03"><div class="date">03 FEB · 峡谷与西海岸</div><h3>Masca 徒步 + 巨人悬崖 + 度假</h3><span class="tag">Ritz-Carlton Abama</span><span class="tag">计划场次 · 未确认出票</span><ul class="schedule"><li><strong>07:20–08:00</strong> 从丽思出发，自驾约23公里至 <a href="https://maps.app.goo.gl/Zyzcr51Smch8qRWE7" target="_blank" rel="noopener">Santiago del Teide 指定停车场</a>，07:50左右停车，再步行约10分钟至 <a href="https://maps.app.goo.gl/EWsFmsYdZXnrzLor6" target="_blank" rel="noopener">4692公交站</a>。</li><li><strong>08:10–09:00</strong> 计划乘355公交约20分钟到 Masca 村；上车买票、留好票据，09:00前到游客中心签到。</li><li><strong>09:30–13:00</strong> 单程下行约5公里、下降约750米，官方估时约4小时；尽量13:00前到码头，但不得为赶船加快危险路段。</li><li><strong>13:30–14:00</strong> 乘 Marítima Acantilados 船前往 Los Gigantes，预计船程20–30分钟，以实际海况为准。</li><li><strong>14:00–15:00</strong> Los Gigantes 港口海鲜午餐。</li><li><strong>15:00–15:30</strong> 步行至港口旁 <a href="https://www.webtenerife.co.uk/what-see/beaches/playa-de-los-guios/" target="_blank" rel="noopener">Playa de Los Guíos 黑沙滩</a>，仰望巨人悬崖、拍照。仅在开放且海况安全时入水。</li><li><strong>15:30–16:00</strong> 打车约22–25分钟回 Santiago del Teide 停车场取车，也可乘325/462路（另计等车时间）。</li><li><strong>16:15–16:40</strong> 自驾到 <a href="https://www.webtenerife.com/que-visitar/miradores/mirador-archipenque/" target="_blank" rel="noopener">Mirador de Archipenque 观景台</a>，俯瞰海港与悬崖，免费；若停车困难可略过。</li><li><strong>17:00左右</strong> 回丽思卡尔顿，休息、泳池或海边日落。<a href="https://www.ritzcarlton.com/en/hotels/tfsrz-the-ritz-carlton-abama/spa/" target="_blank" rel="noopener">酒店SPA</a> 可选，水疗设施参考€30/人，通常18:00关闭，按摩另预约。</li></ul><div class="info masca-note"><strong>预约组合：09:30 徒步 + 13:30 船</strong><p>两人峡谷票€81.32 + 船票€50 = €131.32（公交、出租车及餐饮另付）。这是规定允许的最长4小时间隔，并非保证登船；请购票前确认码头登船截止与迟到处理。携带护照、两张预约、公交票、合规徒步鞋及每人至少1.5L水。</p><p>如天气导致步道或码头关闭，遵从景区现场安排；备选为山村观景或酒店休息。</p><a href="https://www.caminobarrancodemasca.com/en/booking/experience/705/" target="_blank" rel="noopener">预约峡谷</a> · <a href="https://mascawatertaxi.com/en/reservas/" target="_blank" rel="noopener">预约船票</a> · <a href="https://www.caminobarrancodemasca.com/en/masca-today/" target="_blank" rel="noopener">实时开放</a></div></article>
+<article class="day" id="feb02"><div class="date">02 FEB · 抵达</div><h3>西海岸住宿 + 专业观星</h3><span class="tag">Ritz-Carlton Abama</span><div class="trip-links"><a href="#overview" data-show="feb02">在地图上看路线</a><a href="#routes" data-show="feb02">当天交通</a></div><ul><li>抵达机场、取车、入住酒店。</li><li>18:30 左右出发，20:00 观星（建议场次，约1小时）。</li><li>实际集合点以观星团通知为准；若抵达较晚可改期。</li></ul><a href="https://www.teidestars.com/en/products/teide-stars-tour-en?variant=53629429678413" target="_blank" rel="noopener">Teide Stars 预约</a></article>
+<article class="day" id="feb03"><div class="date">03 FEB · 峡谷与西海岸</div><h3>Masca 徒步 + 巨人悬崖 + 度假</h3><span class="tag">Ritz-Carlton Abama</span><span class="tag">计划场次 · 未确认出票</span><div class="trip-links"><a href="#overview" data-show="feb03">在地图上看路线</a><a href="#routes" data-show="feb03">当天交通</a></div><ul class="schedule"><li><strong>07:20–08:00</strong> 从丽思出发，自驾约23公里至 <a href="https://maps.app.goo.gl/Zyzcr51Smch8qRWE7" target="_blank" rel="noopener">Santiago del Teide 指定停车场</a>，07:50左右停车，再步行约10分钟至 <a href="https://maps.app.goo.gl/EWsFmsYdZXnrzLor6" target="_blank" rel="noopener">4692公交站</a>。</li><li><strong>08:10–09:00</strong> 计划乘355公交约20分钟到 Masca 村；上车买票、留好票据，09:00前到游客中心签到。</li><li><strong>09:30–13:00</strong> 单程下行约5公里、下降约750米，官方估时约4小时；尽量13:00前到码头，但不得为赶船加快危险路段。</li><li><strong>13:30–14:00</strong> 乘 Marítima Acantilados 船前往 Los Gigantes，预计船程20–30分钟，以实际海况为准。</li><li><strong>14:00–15:00</strong> Los Gigantes 港口海鲜午餐。</li><li><strong>15:00–15:30</strong> 步行至港口旁 <a href="https://www.webtenerife.co.uk/what-see/beaches/playa-de-los-guios/" target="_blank" rel="noopener">Playa de Los Guíos 黑沙滩</a>，仰望巨人悬崖、拍照。仅在开放且海况安全时入水。</li><li><strong>15:30–16:00</strong> 打车约22–25分钟回 Santiago del Teide 停车场取车，也可乘325/462路（另计等车时间）。</li><li><strong>16:15–16:40</strong> 自驾到 <a href="https://www.webtenerife.com/que-visitar/miradores/mirador-archipenque/" target="_blank" rel="noopener">Mirador de Archipenque 观景台</a>，俯瞰海港与悬崖，免费；若停车困难可略过。</li><li><strong>17:00左右</strong> 回丽思卡尔顿，休息、泳池或海边日落。<a href="https://www.ritzcarlton.com/en/hotels/tfsrz-the-ritz-carlton-abama/spa/" target="_blank" rel="noopener">酒店SPA</a> 可选，水疗设施参考€30/人，通常18:00关闭，按摩另预约。</li></ul><div class="info masca-note"><strong>预约组合：09:30 徒步 + 13:30 船</strong><p>两人峡谷票€81.32 + 船票€50 = €131.32（公交、出租车及餐饮另付）。这是规定允许的最长4小时间隔，并非保证登船；请购票前确认码头登船截止与迟到处理。携带护照、两张预约、公交票、合规徒步鞋及每人至少1.5L水。</p><p>如天气导致步道或码头关闭，遵从景区现场安排；备选为山村观景或酒店休息。</p><a href="https://www.caminobarrancodemasca.com/en/booking/experience/705/" target="_blank" rel="noopener">预约峡谷</a> · <a href="https://mascawatertaxi.com/en/reservas/" target="_blank" rel="noopener">预约船票</a> · <a href="https://www.caminobarrancodemasca.com/en/masca-today/" target="_blank" rel="noopener">实时开放</a></div></article>
 <article class="day" id="feb04">
 <div class="date">04 FEB · 西北海岸与换酒店</div>
 <h3>加拉奇科老城与伊科德龙血树</h3>
@@ -59,7 +162,7 @@
 <div><b>13:30　转往 Icod</b><span>沿 TF-42 向东约 6 公里，留 30 分钟开车、停车和步行。</span></div>
 <div><b>15:30　返回西南海岸</b><span>经丽思取行李再到 Tivoli，约 57 公里。预计 17:30 入住。</span></div>
 </div>
-<div class="trip-links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=The+Ritz-Carlton+Tenerife+Abama%2C+Gu%C3%ADa+de+Isora&amp;destination=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;travelmode=driving&amp;waypoints=28.371928%2C-16.767589%7CParking+del+Drago%2C+Av.+de+Canarias+2%2C+Icod+de+los+Vinos%7CThe+Ritz-Carlton+Tenerife+Abama%2C+Gu%C3%ADa+de+Isora" target="_blank" rel="noopener">4 日全程导航</a><a href="#overview" data-show="feb04">在地图上看路线</a><a href="https://www.webtenerife.com/sobre-tenerife/la-isla/municipios/garachico/" target="_blank" rel="noopener">老城步行指南</a><a href="https://icoddelosvinosturismo.com/parque-del-drago/" target="_blank" rel="noopener">龙血树公园</a></div>
+<div class="trip-links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=The+Ritz-Carlton+Tenerife+Abama%2C+Gu%C3%ADa+de+Isora&amp;destination=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;travelmode=driving&amp;waypoints=28.371928%2C-16.767589%7CParking+del+Drago%2C+Av.+de+Canarias+2%2C+Icod+de+los+Vinos%7CThe+Ritz-Carlton+Tenerife+Abama%2C+Gu%C3%ADa+de+Isora" target="_blank" rel="noopener">4 日全程导航</a><a href="#overview" data-show="feb04">在地图上看路线</a><a href="#routes" data-show="feb04">当天交通</a><a href="https://www.webtenerife.com/sobre-tenerife/la-isla/municipios/garachico/" target="_blank" rel="noopener">老城步行指南</a><a href="https://icoddelosvinosturismo.com/parque-del-drago/" target="_blank" rel="noopener">龙血树公园</a></div>
 <ul class="schedule">
 <li><strong>08:15–09:00　早餐、退房</strong>前一晚向丽思礼宾部确认退房后能否寄存到 17:00。取好寄存凭证，证件和贵重物品随身带。若不能寄存，见下方替代安排。</li>
 <li><strong>09:00–10:10　开往加拉奇科</strong>沿 TF-1 往 Santiago del Teide，经 El Tanque 下山，按导航到<a href="https://www.google.com/maps/dir/?api=1&amp;origin=The+Ritz-Carlton+Tenerife+Abama%2C+Gu%C3%ADa+de+Isora&amp;destination=28.371928%2C-16.767589&amp;travelmode=driving" target="_blank" rel="noopener">旧港 Muelle Viejo 一带</a>。按现场标志找正规车位。若旧港封闭或已满，改找<a href="https://www.google.com/maps/search/?api=1&amp;query=Aparcamiento+Ayuntamiento+Garachico+Tenerife" target="_blank" rel="noopener">市政厅附近停车场</a>。</li>
@@ -85,7 +188,7 @@
 <div><b>09:00 前　抵达下站</b><span>在 TF-21 公路 43 公里处找缆车站停车区，预留 30 分钟停车、步行和检票。</span></div>
 <div><b>09:30　到登车区</b><span>按 09:50 上行票倒推。提前 20 分钟持票到登车区，此时应已停好车。</span></div>
 </div>
-<div class="trip-links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;destination=28.254448%2C-16.625747&amp;travelmode=driving&amp;waypoints=28.230820%2C-16.760441" target="_blank" rel="noopener">酒店到缆车下站</a><a href="#overview" data-show="feb05">在地图上看路线</a><a href="https://www.google.com/maps/search/?api=1&amp;query=28.254448%2C-16.625747" target="_blank" rel="noopener">下站定位</a><a href="https://cic.tenerife.es/" target="_blank" rel="noopener">岛上路况</a><a href="https://www.volcanoteide.com/en/how-s-the-weather-on-mt-teide-today" target="_blank" rel="noopener">缆车与天气</a></div>
+<div class="trip-links"><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;destination=28.254448%2C-16.625747&amp;travelmode=driving&amp;waypoints=28.230820%2C-16.760441" target="_blank" rel="noopener">酒店到缆车下站</a><a href="#overview" data-show="feb05">在地图上看路线</a><a href="#routes" data-show="feb05">当天交通</a><a href="https://www.google.com/maps/search/?api=1&amp;query=28.254448%2C-16.625747" target="_blank" rel="noopener">下站定位</a><a href="https://cic.tenerife.es/" target="_blank" rel="noopener">岛上路况</a><a href="https://www.volcanoteide.com/en/how-s-the-weather-on-mt-teide-today" target="_blank" rel="noopener">缆车与天气</a></div>
 <div class="info">
 <strong>上山怎么开</strong>
 <p>从酒店上 TF-1，向 Guía de Isora / Santiago del Teide 方向行驶。按 Chío、El Teide 路牌，经 TF-82 接 TF-38 上山。在 Boca Tauce 路口转入 TF-21，沿 Parador、Teleférico 方向再开约 10 公里。目的地认准 <b>Teleférico del Teide · Estación Base</b>（地图 8 号）。从缆车上站到 9 号山顶还需持许可步行。</p>
@@ -110,70 +213,260 @@
 <article class="day" id="feb06">
 <div class="date">06 FEB · 离岛</div><h3>退房、还车与登机</h3>
 <p>早餐后检查证件、充电器和保险箱，退房后直接去机场。先看机票上的机场代码，再核对租车公司的还车地址。今天不安排跨岛游览或出海。</p>
-<ul class="schedule">
+<div class="trip-links"><a href="#overview" data-show="feb06">在地图上看路线</a><a href="#routes" data-show="feb06">当天交通</a></div><ul class="schedule">
 <li><strong>TFS　特内里费南机场</strong>从 Tivoli 出发约 24 公里，正常车程约 25 分钟。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;destination=Tenerife+South+Airport+TFS&amp;travelmode=driving" target="_blank" rel="noopener">前往南机场</a></li>
-<li><strong>TFN　特内里费北机场</strong>从 Tivoli 出发约 85 公里，正常车程约 55 分钟。出发前查早高峰路况。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;destination=Tenerife+North+Airport+TFN&amp;travelmode=driving" target="_blank" rel="noopener">前往北机场</a></li>
+<li><strong>TFN　特内里费北机场</strong>从 Tivoli 出发约 85 公里，车程约 55–70 分钟。出发前查早高峰路况。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;destination=Tenerife+North+Airport+TFN&amp;travelmode=driving" target="_blank" rel="noopener">前往北机场</a></li>
 </ul>
 <div class="info"><strong>从航空公司建议到达航站楼的时间倒推</strong><p>先扣掉实时车程，再给加油、验车、还钥匙和步行留 45–60 分钟。若租车点在机场外，另加等车和接驳时间。具体时间以机票和租车订单为准。</p></div>
 </article>
 </div></section>
 <section id="stay"><h2>住宿区域建议</h2><p class="sub">2 月 2、3 日住 Abama，4 日换到 La Caleta 连住两晚，6 日退房离岛。下列酒店用于规划路线，入住以订单为准。</p><div class="hotels"><article class="hotel"><h3>Ritz-Carlton Abama</h3><p>西海岸 · 靠近 Masca 换乘区、巨人悬崖及潜水中心。</p><a href="https://www.google.com/maps/search/?api=1&query=The+Ritz-Carlton+Tenerife+Abama" target="_blank" rel="noopener">酒店定位</a></article><article class="hotel"><h3>Tivoli La Caleta</h3><span class="tag">4、5 日 · 两晚</span><p>5 日上山和 6 日去机场的出发点，靠近海滨步道和餐饮区。</p><a href="https://www.tivolihotels.com/en/tivoli-la-caleta-tenerife" target="_blank" rel="noopener">官网</a></article><article class="hotel"><h3>La Caleta 其他候选</h3><p><a href="https://www.h10hotels.com/en/tenerife-hotels/h10-costa-adeje-palace/" target="_blank" rel="noopener">H10 Costa Adeje Palace</a>（性价比备选）</p><p><a href="https://www.barcelo.com/en-es/royal-hideaway-corales-beach/" target="_blank" rel="noopener">Royal Hideaway Corales Beach</a>（成人海景度假）</p></article></div></section>
 <section id="book"><h2>预约与官方信息</h2><p class="sub">PNT10 登顶许可已确认；其余未确认出票项目仅为规划参考，不代表已付款或锁定余位。</p><div class="links"><a href="https://www.teidestars.com/en/products/teide-stars-tour-en?variant=53629429678413" target="_blank" rel="noopener">01　观星团 · Teide Stars</a><a href="https://www.caminobarrancodemasca.com/en/booking/experience/705/" target="_blank" rel="noopener">02　Masca 峡谷步道</a><a href="https://mascawatertaxi.com/en/reservas/" target="_blank" rel="noopener">03　Masca 水上出租船（3日13:30计划）</a><a href="https://www.caminobarrancodemasca.com/en/collaborating-active-tourism-companies/transport-companies/" target="_blank" rel="noopener">04　船运公司官方排班</a><a href="https://www.volcanoteide.com/en/volcano_teide/independently/teide_cable_car" target="_blank" rel="noopener">05　泰德峰缆车（5日09:50建议）</a><a href="https://www.webtenerife.com/que-visitar/jardines-y-parques/parque-del-drago/" target="_blank" rel="noopener">06　千年龙血树公园</a><a href="https://whalewatchtenerife.org/whale-watching-tour/" target="_blank" rel="noopener">07　观鲸团（行程外备选）</a><a href="https://www.divingtenerife.co.uk/try-dive" target="_blank" rel="noopener">08　水肺潜水备选</a></div><div class="info"><strong>出发前检查：</strong>山地天气、封路、缆车与 PNT10 开放状况、Masca 港口和船班、必备装备；如潜水请遵照专业教练有关之后高海拔活动及乘机的安全间隔。</div></section>
-<footer>特内里费岛旅行参考指南 · 地点基于经纬度 · 距离与时间为估算。所有预订、日期、运营及天气以官方实时信息为准。地图与路线数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。自驾路线由 <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> 估算，仅供行前参考，出发时请以实时导航和现场标志为准。</footer>
+<footer>特内里费岛旅行参考指南 · 地点基于经纬度 · 距离与时间为估算。所有预订、日期、运营及天气以官方实时信息为准。地图与路线数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。道路走向由 <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> 估算，仅供行前参考，出发时请以实时导航和现场标志为准。</footer>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="./drives.js"></script>
+<script src="./drives.js?v=5days"></script>
 <script>
 const points=[
 [1,"Ritz-Carlton Abama 丽思卡尔顿",28.17098,-16.80123,"coast","2、3 日住宿。4 日上午退房，确认寄存行李后再出发，约 16:30 回来取行李。"],
 [2,"Tivoli La Caleta",28.095965,-16.74810,"coast","4、5 日住宿规划。5 日 07:30 出发，经 Chío 至缆车下站约 59 公里，预留 75–90 分钟。6 日退房离岛。"],
-[3,"La Ruleta / Roques de García",28.22305,-16.63126,"teide","2月2日观星区域（集合以通知为准）；2月5日下午14:30–15:15 看指形火山岩，距缆车约 4 公里。"],
-[4,"Santiago del Teide 停车换乘",28.29482,-16.81055,"north","Masca 徒步自驾停车后步行至4692站，乘355公交。"],
+[3,"La Ruleta / Roques de García",28.22305,-16.63126,"teide","2 月 2 日观星参考区域（集合以通知为准）；2月5日下午14:30–15:15 看指形火山岩，距缆车约 4 公里。"],
+[4,"Santiago del Teide 停车换乘",28.294976,-16.810826,"north","Masca 徒步自驾停车后步行至4692站，乘355公交。"],
 [5,"Masca 峡谷游客中心",28.30524,-16.84060,"north","徒步起点，约5公里、4小时，下降约750米。严格按官方预约签到。"],
 [6,"Masca 海湾与登船处",28.28893,-16.86230,"north","峡谷终点；提前确认船班、海况与登船规则。"],
-[7,"Los Gigantes 港口及潜水区域",28.24694,-16.84144,"coast","巨人悬崖、潜水与 Masca 返程港。距丽思约14分钟；回停车区打车约22分钟。"],
+[7,"Los Gigantes 港口及潜水区域",28.24694,-16.84144,"coast","巨人悬崖、潜水与 Masca 返程港。丽思至这里约 13 公里、14 分钟。回停车区打车约 22 分钟。"],
 [8,"泰德峰缆车下站",28.254448,-16.625747,"teide","5 日 09:00 前抵达 TF-21 第 43 公里处。按 09:50 上行票，09:30 前须到登车区，缆车约 8 分钟到上站。"],
 [9,"泰德峰顶 3715m",28.272706,-16.642339,"teide","西班牙最高峰，2月5日PNT10 10:30–12:00 登顶许可已确认；需另买往返缆车，天气和装备要求须核实。"],
 [10,"Garachico 火山海岸",28.37323,-16.76625,"north","4 日 10:10–13:30。旧港附近停车，沿海池与城堡散步，再去自由广场午餐。"],
 [11,"Icod 千年龙血树",28.36611,-16.72222,"north","4 日 14:00–15:15。车停 Parking del Drago，步行至 San Marcos 教堂旁的公园入口，参观古树和观景台。"],
-[12,"Puerto Colón 观鲸码头",28.07811,-16.73594,"coast","观鲸与海豚活动约2小时；距 Tivoli 约8分钟。"],
-[13,"TFS 南机场",28.04444,-16.57250,"airport","距丽思约35分钟；距 Tivoli 约 25 分钟。"],
-[14,"TFN 北机场",28.48750,-16.34611,"airport","距丽思约62分钟；距 Tivoli 约 55 分钟。"],
+[12,"Puerto Colón 观鲸码头",28.07811,-16.73594,"coast","观鲸与海豚活动约2小时；距 Tivoli 约 4.6 公里、8 分钟。"],
+[13,"TFS 南机场",28.048819,-16.578464,"airport","距丽思约 30–35 分钟，距 Tivoli 约 25 分钟。"],
+[14,"TFN 北机场",28.488708,-16.345135,"airport","距丽思约 60–75 分钟，距 Tivoli 约 55–70 分钟。"],
 [15,"Playa de Los Guíos 黑沙滩",28.24749,-16.84068,"coast","2月3日15:00–15:30，港口旁步行可达；黑色火山沙、近距离巨人悬崖，入水需看海况。"],
 [16,"Mirador de Archipenque 观景台",28.24034,-16.83698,"coast","2月3日16:15–16:40，取车后顺路停留，免费俯瞰港口和巨人悬崖；停车位有限。"],
 [17,"Parador de Las Cañadas del Teide",28.22448,-16.62712,"teide","国家公园内山景酒店餐厅。2 月 5 日建议 13:30 午餐，距缆车下站约 4 公里。"],
 [18,"Mirador del Llano de Ucanca",28.21134,-16.63513,"teide","2 月 5 日 15:20–15:45，TF-21公路观景台；可看到火山盆地、泰德和Pico Viejo，距缆车约6.4公里。"]
 ];
-const routes=[["丽思 → 观星区域","自驾","49 km","45 分钟"],["丽思 → Masca 换乘停车区","自驾","23 km","21 分钟"],["停车区 → Masca 村","公交355","—","约20 分钟"],["Masca 峡谷 → 海湾","徒步","约5 km","约4 小时"],["Masca 海湾 → Los Gigantes 港口","船","—","预计20–30 分钟"],["Los Gigantes 港口 → Los Guíos 黑沙滩","步行","邻近","约5–10 分钟"],["Los Gigantes → 停车区","出租车","14.7 km","22 分钟"],["丽思 → 潜水中心","自驾","13 km","14 分钟"],["丽思 → Garachico 旧港","自驾","约 42 km","约 47 分钟"],["旧港 → Parking del Drago","自驾","约 6 km","约 10 分钟"],["龙血树停车场 → 丽思取行李","自驾","约 40 km","约 46 分钟"],["丽思 → Tivoli","自驾","约 17 km","约 22 分钟"],["Tivoli → 缆车下站（经 Chío）","自驾","约 59 km","约 60–70 分钟，计划留 90 分钟"],["Tivoli → 缆车下站（经 Vilaflor）","自驾备选","约 54 km","约 60 分钟，另留山路缓冲"],["缆车下站 → 上站","缆车","—","约8 分钟"],["La Rambleta → 泰德峰顶","徒步PNT10","约0.65 km（单程）","上行约40分钟"],["缆车下站 → Parador / Roques de García","自驾","约 4 km","约 5–10 分钟"],["Roques de García → Llano de Ucanca","自驾","约2 km","约5分钟"],["Ucanca → Tivoli（经 Chío）","自驾","约 53 km","约 56 分钟，另留山路缓冲"],["Tivoli → 观鲸码头","自驾","4.6 km","8 分钟"],["南机场 → 丽思","自驾","36 km","35 分钟"],["北机场 → 丽思","自驾","96 km","62 分钟"],["Tivoli → 南机场 TFS","自驾","约 24 km","约 25 分钟"],["Tivoli → 北机场 TFN","自驾","约 85 km","约 55 分钟"]];
-const color={coast:"#237766",north:"#a65d34",teide:"#77529d",airport:"#326e9f"},cat={coast:"西南海岸",north:"西北部",teide:"泰德火山",airport:"机场"};
-const nav=p=>"https://www.google.com/maps/search/?api=1&query="+p[2]+","+p[3];
-const list=document.querySelector("#locations"),svg=document.querySelector("#fallback"),detail=document.querySelector("#detail");let map,markers={},filter="all",selected=11;
-const dayTrips={
-  feb04:{ids:[1,10,11,2],title:"4 日 · 丽思出发，经旧港、龙血树公园，回丽思取行李后到 Tivoli",km:105},
-  feb05:{ids:[2,8,9,17,3,18],title:"5 日 · Tivoli 经 Chío 往返缆车下站，回程经 Parador 和 Ucanca",km:117}
+// The selected date is shared by the map and the transport table.
+// Arrival and departure airports are independent examples.
+const airports={feb02:"TFS",feb06:"TFS"};
+const airportInfo={
+  TFS:{id:13,name:"南机场 TFS",arrive:["约 34–36 km","约 30–35 分钟"],depart:["约 22–24 km","约 25 分钟"]},
+  TFN:{id:14,name:"北机场 TFN",arrive:["约 96–99 km","约 60–75 分钟"],depart:["约 85 km","约 55–70 分钟"]}
 };
-const visible=p=>filter==="all"||(dayTrips[filter]?dayTrips[filter].ids.includes(p[0]):p[4]===filter);
-const shown=()=>dayTrips[filter]?dayTrips[filter].ids.map(id=>points.find(p=>p[0]===id)):points.filter(visible);
-const track=()=>window.drivePaths?.[filter]||[];
-let routeLayer;
-function showDrive(){
-  const trip=dayTrips[filter], note=document.querySelector("#trip-note");
-  note.hidden=!trip;
-  note.innerHTML=trip?trip.title+"。自驾约 "+trip.km+" 公里，路线仅供参考。<a href='#"+filter+"'>查看当天行程</a>":"";
-  if(!map)return;
-  if(routeLayer)routeLayer.remove();
-  const path=track();
-  if(!path.length)return;
-  routeLayer=L.layerGroup([
-    L.polyline(path,{color:"#fff",weight:7,opacity:0.92,interactive:false}),
-    L.polyline(path,{color:"#a24527",weight:4,opacity:0.96,interactive:false})
-  ]).addTo(map);
+const days={
+  feb02:{day:2,label:"抵达",name:"抵达、入住与观星"},
+  feb03:{day:3,label:"峡谷",name:"Masca 峡谷与巨人悬崖"},
+  feb04:{day:4,label:"西北岸",name:"西北海岸与换酒店"},
+  feb05:{day:5,label:"泰德峰",name:"泰德峰与火山公路"},
+  feb06:{day:6,label:"离岛",name:"退房、还车与离岛"}
+};
+const styles={
+  drive:{label:"自驾",color:"#a24527"},
+  bus:{label:"公交",color:"#4952a4",dash:"9 5"},
+  taxi:{label:"出租车",color:"#803976",dash:"10 5"},
+  foot:{label:"步行示意",color:"#126445",dash:"3 6"},
+  boat:{label:"乘船示意",color:"#0959a3",dash:"8 6"},
+  peak:{label:"缆车与徒步示意",color:"#684495",dash:"6 5"}
+};
+const coords=id=>points.find(p=>p[0]===id).slice(2,4);
+const segment=(mode,path)=>({mode,path,style:styles[mode]});
+const road=(key,mode="drive")=>segment(mode,window.drivePaths?.[key]||[]);
+function makeTrip(id){
+  const code=airports[id], airport=airportInfo[code];
+  switch(id){
+    case "feb02":return {
+      ids:[airport.id,1,3],
+      title:airport.name+" · 丽思 Abama · 观星往返",
+      paths:[road("in"+code),road("stars")],
+      rows:[
+        [airport.name+" → 丽思 Abama","取车自驾",...airport.arrive],
+        ["丽思 Abama → La Ruleta 观星区","自驾","约 49 km","约 45–60 分钟"],
+        ["观星区 → 丽思 Abama","自驾","约 48 km","约 55 分钟"]
+      ],
+      tip:"机场路段从航站区起算，取车地点以租车订单为准。观星区仅作参考，出发前请以观星团发来的集合点为准。"
+    };
+    case "feb03":{
+      const stop=[28.297098,-16.815885];
+      return {
+        ids:[1,4,5,6,7,15,16],
+        title:"丽思 · Masca 峡谷 · 巨人悬崖 · 取车返程",
+        paths:[
+          road("park"),road("vista"),road("taxi","taxi"),
+          road("bus","bus"),segment("foot",[coords(4),stop]),segment("foot",[coords(5),coords(6)]),
+          segment("boat",[coords(6),[28.286,-16.867],[28.266,-16.862],[28.247,-16.846],coords(7)]),
+          segment("foot",[coords(7),coords(15)])
+        ],
+        rows:[
+          ["丽思 Abama → Santiago del Teide 停车区","自驾","约 21–23 km","约 21–25 分钟"],
+          ["停车区 → 4692 公交站","步行","—","约 10 分钟"],
+          ["4692 站 → Masca 村","355 路公交","约 6.5 km","约 20 分钟"],
+          ["Masca 游客中心 → 海湾","峡谷徒步","约 5 km","约 4 小时"],
+          ["Masca 海湾 → Los Gigantes 港口","乘船","—","约 20–30 分钟"],
+          ["港口 ↔ Los Guíos 黑沙滩","步行","—","单程约 5–10 分钟"],
+          ["Los Gigantes → 停车区取车","出租车","约 15 km","约 20–25 分钟"],
+          ["停车区 → Archipenque 观景台","自驾","约 14 km","约 15 分钟"],
+          ["观景台 → 丽思 Abama","自驾","约 12 km","约 15–20 分钟"]
+        ],
+        tip:"虚线表示换乘或步行路段。峡谷和海上的连线仅示意起终点，请按景区步道和船公司指引通行。"
+      };
+    }
+    case "feb04":return {
+      ids:[1,10,11,2],
+      title:"丽思 · 加拉奇科 · 龙血树 · 回丽思取行李 · Tivoli",
+      paths:[road("feb04")],distance:"约 105 公里",
+      rows:[
+        ["丽思 Abama → Garachico 旧港","自驾","约 42 km","约 47 分钟"],
+        ["旧港 → 熔岩海池 → 老城 → 旧港","步行游览","—","约 2 小时，另留午餐时间"],
+        ["旧港 → Parking del Drago","自驾","约 6 km","约 10 分钟"],
+        ["停车场 ↔ 龙血树公园","步行游览","—","园内约 75 分钟"],
+        ["龙血树停车场 → 丽思取行李","自驾","约 40 km","约 46 分钟"],
+        ["丽思 Abama → Tivoli La Caleta","自驾","约 17 km","约 22 分钟"]
+      ],
+      tip:"全日自驾约 105 公里。路线按退房后在丽思寄存行李安排。若提前把行李送到 Tivoli，下午可从伊科德直接回新酒店。"
+    };
+    case "feb05":return {
+      ids:[2,8,9,17,3,18],
+      title:"Tivoli · Chío · 泰德峰 · 火山观景台 · Tivoli",
+      paths:[road("feb05"),segment("peak",[coords(8),coords(9)])],distance:"约 117 公里",
+      rows:[
+        ["Tivoli → 缆车下站（经 Chío）","自驾","约 59 km","约 60–70 分钟，预留 90 分钟"],
+        ["缆车下站 → La Rambleta 上站","缆车","—","约 8 分钟"],
+        ["上站 ↔ 泰德峰顶","PNT10 徒步","单程约 0.65 km","上行约 40 分钟，12:00 前返回"],
+        ["La Rambleta 上站 → 下站","缆车","—","约 8 分钟，另计排队"],
+        ["缆车下站 → Parador / Roques de García","自驾","约 4 km","约 5–10 分钟"],
+        ["Roques de García → Llano de Ucanca","自驾","约 2 km","约 5 分钟"],
+        ["Ucanca → Tivoli（经 Chío）","自驾","约 53 km","约 56 分钟，另留山路缓冲"]
+      ],
+      tip:"主线往返自驾约 117 公里。若西线受限，确认南线开放后可改经 Vilaflor，酒店到下站约 54 公里，纯车程约 60 分钟。"
+    };
+    case "feb06":return {
+      ids:[2,airport.id],
+      title:"Tivoli La Caleta · "+airport.name+" · 还车离岛",
+      paths:[road("out"+code)],
+      rows:[
+        ["Tivoli La Caleta → "+airport.name,"自驾",...airport.depart],
+        ["加油、还车 → 航站楼","还车与步行","—","预留 45–60 分钟"]
+      ],
+      tip:"先按机票确认机场，再按租车订单确认还车地址。若在机场外还车，另加等车和接驳时间。"
+    };
+  }
 }
-document.querySelector("#routebody").innerHTML=routes.map(r=>"<tr>"+r.map(v=>"<td>"+v+"</td>").join("")+"</tr>").join("");
+const color={coast:"#237766",north:"#a65d34",teide:"#77529d",airport:"#326e9f"},cat={coast:"西南海岸",north:"西北部",teide:"泰德火山",airport:"机场"};
+const nav=p=>"https://www.google.com/maps/search/?api=1&query="+(p[4]==="airport"?encodeURIComponent(p[0]===13?"Tenerife South Airport TFS":"Tenerife North Airport TFN"):p[2]+","+p[3]);
+const get=id=>document.getElementById(id);
+const list=get("locations"),svg=get("fallback"),detail=get("detail");
+const dayFromHash=()=>Object.hasOwn(days,location.hash.slice(1))?location.hash.slice(1):null;
+let activeDay=dayFromHash()||"feb02",filter=activeDay,trip=makeTrip(activeDay);
+let map,markers={},routeLayer,selected=trip.ids[0];
+const dayView=()=>filter===activeDay;
+const visible=p=>filter==="all"||(dayView()?trip.ids.includes(p[0]):p[4]===filter);
+const shown=()=>dayView()?trip.ids.map(id=>points.find(p=>p[0]===id)):points.filter(visible);
+const tracks=()=>dayView()?trip.paths.filter(s=>s.path.length):[];
+const dateName=()=> "2 月 "+days[activeDay].day+" 日";
+const dateBars=[get("map-days"),get("route-days")];
+const airportBars=[get("map-airports"),get("table-airports")];
+for(const bar of dateBars){
+  const isMap=bar.id==="map-days";
+  Object.entries(days).forEach(([key,day])=>{
+    const btn=document.createElement("button");
+    btn.type="button";
+    btn.dataset.day=key;
+    if(isMap)btn.dataset.filter=key;
+    btn.setAttribute("aria-controls",isMap?"map locations routebody":"routebody map locations");
+    btn.setAttribute("aria-label","2月"+day.day+"日 · "+day.name);
+    btn.innerHTML="<strong>2月"+day.day+"日</strong><span>"+day.label+"</span>";
+    btn.onclick=()=>keepPosition(btn,()=>chooseDay(key));
+    bar.append(btn);
+  });
+}
+for(const bar of airportBars){
+  bar.innerHTML='<b></b><button type="button" data-airport="TFS">南机场 TFS</button><button type="button" data-airport="TFN">北机场 TFN</button><small>按机票选择，抵达与离岛可分开设置。</small>';
+  bar.querySelectorAll("button").forEach(btn=>btn.onclick=()=>{
+    if(!Object.hasOwn(airports,activeDay))return;
+    airports[activeDay]=btn.dataset.airport;
+    keepPosition(btn,()=>chooseDay(activeDay));
+  });
+}
+// Changing the day can also change the height of the map above the table.
+function keepPosition(button,action){
+  const top=button.getBoundingClientRect().top;
+  action();
+  const offset=button.getBoundingClientRect().top-top;
+  if(offset)window.scrollBy({top:offset,behavior:"instant"});
+}
+function syncButtons(){
+  document.querySelectorAll("[data-filter]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.filter===filter));
+  get("route-days").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.day===activeDay));
+  for(const bar of airportBars){
+    bar.hidden=!airports[activeDay]||(bar.id==="map-airports"&&!dayView());
+    if(bar.hidden)continue;
+    bar.querySelector("b").textContent=activeDay==="feb02"?"抵达机场":"离岛机场";
+    bar.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.airport===airports[activeDay]));
+  }
+}
+function renderTransport(){
+  get("route-title").textContent=dateName()+" · "+days[activeDay].name;
+  get("go-plan").href="#"+activeDay;
+  get("routebody").innerHTML=trip.rows.map(row=>"<tr>"+row.map(t=>"<td>"+t+"</td>").join("")+"</tr>").join("");
+  get("route-tip").textContent=trip.tip;
+  get("masca-transfer").hidden=activeDay!=="feb03";
+}
+function showDrive(){
+  get("trip-note").hidden=!dayView();
+  if(dayView()){
+    get("trip-title").textContent=trip.title;
+    get("trip-plan").href="#"+activeDay;
+    const keys=[...new Set(tracks().map(t=>t.mode))];
+    get("trip-key").innerHTML=keys.map(k=>{
+      const style=styles[k];
+      const distance=k==="drive"&&trip.distance?" "+trip.distance:"";
+      return '<span><i style="--stroke:'+style.color+'" class="'+(style.dash?'other':'')+'"></i>'+style.label+distance+'</span>';
+    }).join("")||"路线暂不可用，仍可查看地点与交通明细。";
+  }
+  if(!map)return;
+  routeLayer?.remove();
+  routeLayer=null;
+  if(!tracks().length)return;
+  const lines=[];
+  for(const {style,path} of tracks()){
+    const stroke={interactive:false,dashArray:style.dash||null,weight:4};
+    lines.push(L.polyline(path,{...stroke,color:"#fff",weight:7,opacity:0.9}),
+      L.polyline(path,{...stroke,color:style.color,opacity:0.98}));
+  }
+  routeLayer=L.layerGroup(lines).addTo(map);
+}
 function describe(p){detail.innerHTML="<h3>"+p[1]+"</h3><p>"+p[5]+"</p><a href='"+nav(p)+"' target='_blank' rel='noopener'>打开 Google Maps 定位</a>"}
 function select(p,zoom=true){selected=p[0];describe(p);renderList();if(map&&markers[p[0]]){if(zoom)map.panTo([p[2],p[3]]);markers[p[0]].openPopup();}}
 function renderList(){list.innerHTML=shown().map(p=>'<button class="loc '+(p[0]===selected?'selected':'')+'" data-id="'+p[0]+'"><strong><i class="badge" style="background:'+color[p[4]]+'">'+p[0]+'</i>'+p[1]+'</strong><span>'+cat[p[4]]+'</span></button>').join("");list.querySelectorAll("button").forEach(b=>b.onclick=()=>select(points.find(p=>p[0]===Number(b.dataset.id))));}
-function drawFallback(){const xy=(lat,lon)=>[70+(lon+16.95)/.80*600,65+(28.57-lat)/.60*535];const polygon=[[28.57,-16.25],[28.53,-16.33],[28.48,-16.33],[28.40,-16.32],[28.33,-16.39],[28.23,-16.42],[28.14,-16.48],[28.04,-16.54],[28.00,-16.65],[28.03,-16.75],[28.13,-16.80],[28.25,-16.86],[28.35,-16.91],[28.40,-16.86],[28.42,-16.73],[28.41,-16.62],[28.43,-16.49],[28.54,-16.34]];svg.innerHTML='<rect width="740" height="640" fill="#c4dfe3"/><polygon points="'+polygon.map(c=>xy(...c).join(",")).join(" ")+'" fill="#dde4c9" stroke="#8fae9c" stroke-width="2"/><text x="28" y="34" fill="#315f68" font-size="20">大西洋 · 坐标示意</text><text x="650" y="52" fill="#315f68" font-size="18">N ↑</text>'+ (track().length?'<polyline points="'+track().map(c=>xy(...c).join(",")).join(" ")+'" stroke="#a24527" fill="none" stroke-width="4"/>':'')+shown().map(p=>{let [x,y]=xy(p[2],p[3]);return '<g class="pin" tabindex="0" role="button" aria-label="'+p[1]+'" data-id="'+p[0]+'"><circle cx="'+x+'" cy="'+y+'" r="14" fill="'+color[p[4]]+'" stroke="white" stroke-width="2"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" fill="white" font-size="13" font-weight="bold">'+p[0]+'</text></g>'}).join("");svg.querySelectorAll(".pin").forEach(b=>{const f=()=>select(points.find(p=>p[0]===Number(b.dataset.id)),false);b.onclick=f;b.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f()}}});}
+function drawFallback(){
+  const polygon=[[28.57,-16.25],[28.53,-16.33],[28.48,-16.33],[28.40,-16.32],[28.33,-16.39],[28.23,-16.42],[28.14,-16.48],[28.04,-16.54],[28.00,-16.65],[28.03,-16.75],[28.13,-16.80],[28.25,-16.86],[28.35,-16.91],[28.40,-16.86],[28.42,-16.73],[28.41,-16.62],[28.43,-16.49],[28.54,-16.34]];
+  const stops=shown();
+  const bounds=stops.map(p=>p.slice(2,4)).concat(tracks().flatMap(t=>t.path));
+  const lat=bounds.map(p=>p[0]),lon=bounds.map(p=>p[1]);
+  const cy=(Math.max(...lat)+Math.min(...lat))/2,cx=(Math.max(...lon)+Math.min(...lon))/2;
+  const scale=Math.min(600/((Math.max(...lon)-Math.min(...lon))*.88),490/(Math.max(...lat)-Math.min(...lat)),5000);
+  const xy=([y,x])=>[Math.round(370+(x-cx)*scale*.88),Math.round(330+(cy-y)*scale)];
+  const line=path=>path.map(xy).map(c=>c.join(",")).join(" ");
+  const paths=tracks().map(({style,path})=>'<polyline points="'+line(path)+'" fill="none" stroke="'+style.color+'" stroke-width="5" stroke-dasharray="'+(style.dash||'none')+'"/>').join("");
+  const used=[];
+  const html=stops.map(p=>{
+    const [x,y]=xy(p.slice(2,4));
+    let a=x,b=y;
+    for(let i=0;i<32 && used.some(([u,v])=>Math.hypot(a-u,b-v)<40);i++){
+      const r=43*(1+Math.floor(i/8));
+      a=x+Math.cos(i*Math.PI/4)*r;b=y+Math.sin(i*Math.PI/4)*r;
+    }
+    used.push([a,b]);
+    return '<g class="pin" tabindex="0" role="button" aria-label="'+p[1]+'" data-id="'+p[0]+'"><line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+color[p[4]]+'" stroke-width="2"/><circle cx="'+a+'" cy="'+b+'" r="19" fill="'+color[p[4]]+'" stroke="white" stroke-width="2"/><text x="'+a+'" y="'+(b+6)+'" text-anchor="middle" fill="white" font-size="18" font-weight="bold">'+p[0]+'</text></g>';
+  }).join("");
+  svg.innerHTML='<rect width="740" height="640" fill="#c4dfe3"/><polygon points="'+line(polygon)+'" fill="#dde4c9" stroke="#8fae9c" stroke-width="2"/><text x="20" y="32" fill="#315f68" font-size="21">经纬度示意</text><text x="660" y="32" fill="#315f68" font-size="22">N ↑</text>'+paths+html;
+  svg.querySelectorAll(".pin").forEach(b=>{
+    const f=()=>select(points.find(p=>p[0]===Number(b.dataset.id)),false);
+    b.onclick=f;
+    b.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f()}};
+  });
+}
 // Keep the geographic anchor in place, shifting only the label when stops overlap.
 function spreadLabels(){
   if(!map)return;
@@ -207,15 +500,56 @@ function spreadLabels(){
     }
   }
 }
-function fit(){if(map){const arr=shown().map(p=>[p[2],p[3]]).concat(track());map.fitBounds(arr,{padding:[36,36],maxZoom:12,animate:false});spreadLabels();}}
-function refresh(){if(map)map.closePopup();showDrive();renderList();drawFallback();if(map){points.forEach(p=>{const layer=markers[p[0]];if(visible(p)){if(!map.hasLayer(layer))layer.addTo(map)}else if(map.hasLayer(layer))map.removeLayer(layer)});fit()}}
-document.querySelectorAll("[data-filter]").forEach(b=>b.onclick=()=>{filter=b.dataset.filter;const pick=shown()[0];selected=pick[0];describe(pick);list.scrollTop=0;document.querySelectorAll("[data-filter]").forEach(x=>x.setAttribute("aria-pressed",x===b));refresh()});
-document.querySelectorAll("[data-show]").forEach(a=>a.addEventListener("click",()=>{
-  document.querySelector('[data-filter="'+a.dataset.show+'"]').click();
-}));
-document.querySelector("#reset").onclick=()=>{document.querySelector('[data-filter="all"]').click();};
-drawFallback();renderList();
+function fit(){
+  if(!map)return;
+  const bounds=shown().map(p=>p.slice(2,4)).concat(tracks().flatMap(t=>t.path));
+  map.fitBounds(bounds,{padding:[36,36],maxZoom:13,animate:false});
+  spreadLabels();
+}
+function refresh(){
+  if(map)map.closePopup();
+  syncButtons();
+  showDrive();
+  renderList();
+  drawFallback();
+  svg.hidden=Boolean(map);
+  if(map){
+    points.forEach(p=>{
+      const layer=markers[p[0]];
+      if(visible(p)){if(!map.hasLayer(layer))layer.addTo(map)}
+      else if(map.hasLayer(layer))map.removeLayer(layer);
+    });
+    fit();
+  }
+}
+function setView(key){
+  filter=key;
+  const pick=shown()[0];
+  selected=pick[0];
+  describe(pick);
+  list.scrollTop=0;
+  refresh();
+}
+function chooseDay(key){
+  if(!Object.hasOwn(days,key))return;
+  activeDay=key;
+  trip=makeTrip(key);
+  renderTransport();
+  setView(key);
+}
+document.querySelectorAll(".filters [data-filter]").forEach(b=>b.onclick=()=>keepPosition(b,()=>setView(b.dataset.filter)));
+document.querySelectorAll("[data-show]").forEach(a=>a.addEventListener("click",()=>chooseDay(a.dataset.show)));
+get("go-map").onclick=()=>chooseDay(activeDay);
+get("reset").onclick=()=>{if(map)map.closePopup();fit()};
+window.addEventListener("hashchange",()=>{
+  const day=dayFromHash();
+  if(day && (activeDay!==day || !dayView())){
+    chooseDay(day);
+    get(day).scrollIntoView({behavior:"instant"});
+  }
+});
+chooseDay(activeDay);
 if(!window.L)document.querySelector("#map-note").textContent="经纬度示意 · 海岸线简化";
-if(window.L){try{map=L.map("map",{scrollWheelZoom:false,zoomSnap:0.25});const tiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});let tileOk=0,tileErrors=0;tiles.on("tileload",()=>tileOk++).on("tileerror",()=>{if(++tileErrors>=4&&!tileOk&&map){map.remove();map=null;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="在线底图无法加载 · 经纬度示意（海岸线简化）";}}).addTo(map);points.forEach(p=>{const icon=L.divIcon({className:"",html:'<div class="mapicon" style="height:30px;width:30px;background:'+color[p[4]]+'">'+p[0]+'</div>',iconSize:[30,30],iconAnchor:[15,15]});markers[p[0]]=L.marker([p[2],p[3]],{icon,title:p[1],alt:p[1]}).addTo(map).bindPopup("<strong>"+p[1]+"</strong><br>"+p[5]+"<br><a href='"+nav(p)+"' target='_blank' rel='noopener'>Google Maps 导航</a>");markers[p[0]].on("click",()=>select(p,false))});map.on("moveend",spreadLabels);fit();document.querySelector("#map-note").textContent="点击编号查看地点";}catch(e){map=null;document.querySelector("#map").style.display="none";}}
+if(window.L){try{map=L.map("map",{scrollWheelZoom:false,zoomSnap:0.25});const tiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});let tileOk=0,tileErrors=0;tiles.on("tileload",()=>tileOk++).on("tileerror",()=>{if(++tileErrors>=4&&!tileOk&&map){map.remove();map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="在线底图无法加载 · 经纬度示意（海岸线简化）";}}).addTo(map);points.forEach(p=>{const icon=L.divIcon({className:"stop-pin",html:'<div class="mapicon" style="height:30px;width:30px;background:'+color[p[4]]+'">'+p[0]+'</div>',iconSize:[30,30],iconAnchor:[15,15]});markers[p[0]]=L.marker([p[2],p[3]],{icon,title:p[1],alt:p[1]}).addTo(map).bindPopup("<strong>"+p[1]+"</strong><br>"+p[5]+"<br><a href='"+nav(p)+"' target='_blank' rel='noopener'>Google Maps 导航</a>");markers[p[0]].on("click",()=>select(p,false))});map.on("moveend",spreadLabels);refresh();document.querySelector("#map-note").textContent="点击编号查看地点";}catch(e){map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="经纬度示意 · 海岸线简化";}}
 </script>
 </body></html>
