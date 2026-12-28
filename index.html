@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="特内里费岛交互地图：住宿、泰德峰、Masca、观星、龙血树与2 月 2–6 日五天四晚自驾行程。"><title>特内里费 · 全岛旅行地图</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="2027年1月30日至2月9日旅行规划：巴黎奥赛与城市地标、特内里费自驾、瓦伦西亚和巴塞罗那；每日交互地图与交通。"><title>法国 · 西班牙旅行地图 | 巴黎与特内里费</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 :root{color-scheme:light;--ink:#183434;--muted:#586f6e;--ocean:#0a3f48;--paper:#f6f6f0;--line:#d7e0d9;--green:#286c56;--sand:#f6d9aa;--rust:#a25238}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}a{color:#1d655b;text-underline-offset:4px}button{font:inherit;cursor:pointer}header{background:var(--ocean);color:#f0f2ed;padding:32px max(24px,calc((100vw - 1120px)/2)) 30px;position:relative;overflow:hidden}header:after{content:"";position:absolute;inset:auto -5% -85% 45%;width:70%;aspect-ratio:1;border:1px solid #e0ce9f40;border-radius:50%;box-shadow:0 0 0 24px #e0ce9f12,0 0 0 62px #e0ce9f0e,0 0 0 108px #e0ce9f0a;pointer-events:none}.brand{font:600 13px/1.4 system-ui;letter-spacing:.24em;text-transform:uppercase;color:#ebc991}h1{margin:14px 0 4px;line-height:1.1;font-size:clamp(34px,6vw,66px);letter-spacing:-.03em}header p{margin:10px 0;color:#d0e2df;max-width:660px}nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}nav a{color:#fff;text-decoration:none;border-bottom:1px solid #9bc5bc;padding:5px 0}nav a:hover{color:#efcc98}main{max-width:1160px;margin:auto;padding:28px 20px 60px}section{margin-bottom:40px;scroll-margin-top:14px}h2{font-size:clamp(23px,3vw,32px);line-height:1.3;margin:0 0 7px}h3{margin:0 0 6px;font-size:19px}p{margin:0 0 12px}.sub{color:var(--muted);margin-bottom:15px}.mapgrid{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(250px,1fr);gap:12px}.mapwrap{min-width:0;position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#c4dfe3;min-height:530px}#map{width:100%;height:100%;min-height:530px;z-index:1}#fallback{width:100%;height:100%;position:absolute;inset:0}#map:not(.leaflet-container){display:none}#map-note{position:absolute;z-index:2;bottom:8px;left:9px;background:#fffdf6e8;border-radius:6px;padding:4px 8px;font-size:12px;pointer-events:none}.sidebar{border:1px solid var(--line);background:#fff;border-radius:16px;padding:12px;max-height:530px;overflow:auto}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.filters button,.reset{border:1px solid #b9cbc5;padding:6px 11px;border-radius:30px;color:#215449;background:#fff;font-size:14px}.filters button[aria-pressed=true]{background:#205f50;color:white;border-color:#205f50}.loc{display:block;text-align:left;background:#fff;border:none;border-bottom:1px solid #e4e9e2;padding:9px 6px;color:var(--ink);width:100%}.loc:hover,.loc.selected{background:#ecf4ec}.loc strong{font-size:15px;display:block}.loc span{font-size:13px;color:var(--muted)}.badge{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:white;font-weight:700;margin-right:6px;vertical-align:middle}.mapicon{border-radius:50%;border:2px solid #fff;box-shadow:0 2px 5px #0005;display:grid;place-items:center;color:white;font-size:14px;font-weight:800}.detail{margin-top:12px;border-left:4px solid #286c56;padding:14px 17px;background:#fff;border-radius:0 8px 8px 0;min-height:94px}.detail a{display:inline-block;margin-right:14px}.tablewrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);background:#fff;border-radius:12px}table{width:100%;border-collapse:collapse;text-align:left;min-width:520px}th,td{padding:11px 14px;border-bottom:1px solid #e3e9e1}th{font-size:14px;color:#fff;background:#285d56}tbody tr:last-child td{border-bottom:none}tbody tr:nth-child(even){background:#f5f8f3}.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.day{border:1px solid var(--line);border-radius:14px;background:#fff;padding:20px;position:relative}.day{grid-column:1/-1;scroll-margin-top:12px;min-width:0}#feb03,#feb05{border-color:#83b09a}.schedule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 24px}.schedule strong{display:block;color:var(--green)}.masca-note p{margin:6px 0 10px}#feb04{border-color:#dfc9a9}.date{font-size:14px;letter-spacing:.12em;font-weight:700;color:var(--rust);margin:0 0 6px}.day ul{padding-left:21px;margin:8px 0 12px}.day li{margin:5px 0}.tag{display:inline-block;border-radius:20px;background:#e1eee5;color:#255141;padding:4px 10px;font-size:14px;margin:0 0 8px}.info{background:#e6eee7;padding:16px 20px;border-radius:12px;margin-top:14px}.hotels{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.hotel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.links{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.links a{background:#fff;border:1px solid var(--line);padding:12px 15px;border-radius:8px;text-decoration:none}.links a:hover{border-color:#286c56}footer{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:14px}.leaflet-popup-content{font-size:14px;line-height:1.5}.leaflet-popup-content strong{font-size:15px}.leaflet-popup-content a{color:#256651}.pin{cursor:pointer}.pin:focus-visible{outline:2px solid #0a3f48}
@@ -121,37 +121,50 @@ button:focus-visible,a:focus-visible{outline:3px solid #bf662e;outline-offset:3p
 @media print{.date-picker button:not([aria-pressed=true]),.trip-jumps,.airport-choice button[aria-pressed=false]{display:none}}
 @media(max-width:740px){header{padding:28px 20px 22px}main{padding:20px 14px 40px}.mapgrid{grid-template-columns:1fr}.mapwrap,#map{height:430px;min-height:430px}.sidebar{max-height:245px}.days,.hotels,.links,.schedule,.stages{grid-template-columns:1fr}.stages div{padding:10px 12px}.stages b{font-size:1rem}.day .tag+.tag{margin-left:0}.trip-links{gap:11px 14px}.day .schedule{gap:11px}.day .info{padding:14px}nav{gap:8px 14px}.day{padding:16px}section{margin-bottom:30px}th,td{padding:9px 11px}}
 @media print{header{background:#fff;color:#183434;padding:10px 0}header p,.brand{color:#183434}nav,.filters,.reset{display:none}.mapgrid{grid-template-columns:2fr 1fr}.mapwrap,#map{height:350px;min-height:350px}.sidebar{max-height:350px}.days{display:block}.day{margin-bottom:16px}.schedule li,.stages,.hotel{break-inside:avoid}main{padding:0}}
+
+.date-picker{grid-template-columns:repeat(6,minmax(0,1fr))}.filters [data-filter="paris"]{--dot:#9d4362}.filters [data-filter="valencia"]{--dot:#bb7830}.filters [data-filter="barcelona"]{--dot:#426b96}.filters [data-filter="journey"]::before{display:none}.journey-overview{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}.journey-overview a{padding:14px;background:#fff;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--ink)}.journey-overview b{display:block;color:var(--green)}.journey-overview small{color:var(--muted)}@media(max-width:740px){.date-picker{grid-template-columns:repeat(4,minmax(0,1fr))}.journey-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:370px){.date-picker{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
-<header><div class="brand">TENERIFE · CANARY ISLANDS</div><h1>特内里费<br>全岛旅行地图</h1><p>2 月 2–6 日 · 五天四晚，从西南海岸出发，走过峡谷、熔岩海岸与泰德峰。</p><nav aria-label="页面导航"><a href="#overview">每日路线</a><a href="#routes">交通与距离</a><a href="#itinerary">五日行程</a><a href="#feb02">2 日 · 抵达</a><a href="#feb03">3 日 · 峡谷</a><a href="#feb04">4 日 · 西北海岸</a><a href="#feb05">5 日 · 泰德峰</a><a href="#feb06">6 日 · 离岛</a><a href="#stay">住宿</a><a href="#book">预约入口</a></nav></header>
+<header><div class="brand">PARIS · TENERIFE · VALENCIA · BARCELONA</div><h1>法国 · 西班牙<br>旅行地图</h1><p>2027年1月30日–2月9日已知旅程 · 巴黎美术馆与塞纳河、特内里费五天四晚自驾，再到西班牙大陆（后段暂定）。</p><nav aria-label="页面导航"><a href="#journey">全程总览</a><a href="#overview">每日路线</a><a href="#routes">交通与距离</a><a href="#itinerary">每日行程</a><a href="#jan31">巴黎</a><a href="#feb02">特内里费</a><a href="#feb07">瓦伦西亚</a><a href="#feb09">巴塞罗那</a><a href="#stay">住宿</a><a href="#book">预约入口</a></nav></header>
 <main>
+<section id="journey"><h2>全程一览 · 1月30日 → 2月9日</h2><p class="sub">以目前已知日期和既定登顶许可为基础。大陆段按先前讨论的2月8日瓦伦西亚→巴塞罗那、9日圣家堂暂排；后续返程日期、航班与酒店待确认。</p><div class="journey-overview"><a href="#jan30"><b>1/30–2/2 · 巴黎</b><small>1/31早晨抵达，下午奥赛；2/1城市经典路线，2/2飞特内里费。</small></a><a href="#feb02"><b>2/2–2/6 · 特内里费</b><small>Abama 两晚 → Tivoli 候选两晚；Masca、龙血树、泰德峰。</small></a><a href="#feb07"><b>2/6–2/8 · 瓦伦西亚（暂定）</b><small>6日离岛后到瓦伦西亚，7日老城与艺术科学城，8日火车。</small></a><a href="#feb09"><b>2/8–2/9 · 巴塞罗那（暂定）</b><small>8日进城，9日圣家堂与高迪建筑。后续日期待确认。</small></a></div><div class="info"><strong>时差：</strong>巴黎、瓦伦西亚、巴塞罗那入冬为CET（比北京时间慢7小时），特内里费为UTC（慢8小时）。各表格使用当日目的地当地时间；2月2日飞往特内里费时钟拨慢1小时，2月6日回西班牙大陆拨快1小时。航班、住宿、未购票的场次均以最终确认单为准。</div></section>
 <section id="overview">
-<h2>每日路线</h2><p class="sub">选日期看当天路线和交通，点编号看地点详情。</p>
+<h2>每日路线</h2><p class="sub">选日期看当天路线和交通，点编号看地点详情；下方也可切换城市或查看跨城总路线。跨城航班、火车与巴黎市区的虚线为地理示意，不是精确轨迹。</p>
 <div class="date-picker" id="map-days" role="group" aria-label="选择地图日期"></div>
 <div id="trip-note" aria-live="polite">
   <div class="journey"><strong id="trip-title"></strong><span id="trip-key"></span></div>
   <div class="trip-jumps"><a href="#routes">交通明细</a><a id="trip-plan" href="#feb02">当天行程</a></div>
 </div>
 <div class="airport-choice" id="map-airports" role="group" aria-label="更换地图机场" hidden></div>
-<div class="mapgrid"><div class="mapwrap"><svg id="fallback" viewBox="0 0 740 640" role="group" aria-label="特内里费地点经纬度示意图"></svg><div id="map" aria-label="特内里费交互地图"></div><div id="map-note">北 ↑ · 地图加载时显示坐标示意</div></div><div class="sidebar" id="locations" aria-label="地点列表"></div>
+<div class="mapgrid"><div class="mapwrap"><svg id="fallback" viewBox="0 0 740 640" role="group" aria-label="旅行地点经纬度示意图"></svg><div id="map" aria-label="法国西班牙交互地图"></div><div id="map-note">北 ↑ · 地图加载时显示坐标示意</div></div><div class="sidebar" id="locations" aria-label="地点列表"></div>
 <div class="filters" role="group" aria-label="按区域浏览">
-  <button data-filter="all" aria-pressed="false">全岛 18 处</button><button data-filter="coast" aria-pressed="false">西南海岸</button><button data-filter="north" aria-pressed="false">西北部</button><button data-filter="teide" aria-pressed="false">泰德火山</button><button data-filter="airport" aria-pressed="false">机场</button><button class="reset" id="reset">重置视野</button>
+  <button data-filter="journey" aria-pressed="false">全程跨城</button><button data-filter="paris" aria-pressed="false">巴黎</button><button data-filter="all" aria-pressed="false">特内里费 18处</button><button data-filter="valencia" aria-pressed="false">瓦伦西亚</button><button data-filter="barcelona" aria-pressed="false">巴塞罗那</button><button data-filter="coast" aria-pressed="false">西南海岸</button><button data-filter="north" aria-pressed="false">西北部</button><button data-filter="teide" aria-pressed="false">泰德火山</button><button data-filter="airport" aria-pressed="false">机场</button><button class="reset" id="reset">重置视野</button>
 </div>
 <div class="detail" id="detail" aria-live="polite"><h3>千年龙血树 · Icod de los Vinos</h3><p>4 日 14:00–15:15 参观龙血树，出园后返回丽思取行李，再到 Tivoli La Caleta 入住。</p><a href="https://www.google.com/maps/search/?api=1&query=Parque+del+Drago+Icod+de+los+Vinos" target="_blank" rel="noopener">打开地图导航</a></div>
 </div>
 </section>
 <section id="routes">
 <h2>交通与距离</h2>
-<p class="sub">车程为估算值，不含停车、等候和游览时间。</p>
+<p class="sub">车程、步行时间为估算值，不含停车、排队、等候和游览时间；航班与火车以订票时刻为准。</p>
 <div class="date-picker" id="route-days" role="group" aria-label="选择交通日期"></div>
 <div class="airport-choice" id="table-airports" role="group" aria-label="更换交通机场" hidden></div>
 <div class="route-heading"><h3 aria-live="polite" id="route-title"></h3><div class="trip-jumps"><a href="#overview" id="go-map">看当天地图</a><a id="go-plan" href="#feb02">当天行程</a></div></div>
 <div class="tablewrap"><table aria-labelledby="route-title"><thead><tr><th scope="col">路线</th><th scope="col">方式</th><th scope="col">距离</th><th scope="col">耗时</th></tr></thead><tbody id="routebody"></tbody></table></div>
 <p id="route-tip"></p>
 <div id="masca-transfer" class="info" hidden><h3>Masca 交通闭环</h3><p>酒店自驾至 Santiago del Teide 指定停车区，徒步约10分钟到公交 4692 站，乘 355 路前往 Masca 村（约20分钟）。峡谷步行约5公里、约4小时，下降约750米，至海湾乘船前往 Los Gigantes；再打车约22分钟或乘462/325公交返回停车区取车。徒步票与船票须配套预约；公交票上车购买并保留查验。勿开私家车到村口参加徒步。</p><a href="https://www.caminobarrancodemasca.com/en/activities/booking/book-your-visit-to-the-masca-trail/" target="_blank" rel="noopener">官方交通与停车指南</a></div></section>
-<section id="itinerary"><h2>五日行程 · 2 月 2–6 日</h2><p class="sub">共四晚。2、3 日住 Abama，4、5 日按 Tivoli La Caleta 安排，6 日离岛。以下均为特内里费当地时间，2 月比北京时间慢 8 小时。</p><div class="days">
-<article class="day" id="feb02"><div class="date">02 FEB · 抵达</div><h3>西海岸住宿 + 专业观星</h3><span class="tag">Ritz-Carlton Abama</span><div class="trip-links"><a href="#overview" data-show="feb02">在地图上看路线</a><a href="#routes" data-show="feb02">当天交通</a></div><ul><li>抵达机场、取车、入住酒店。</li><li>18:30 左右出发，20:00 观星（建议场次，约1小时）。</li><li>实际集合点以观星团通知为准；若抵达较晚可改期。</li></ul><a href="https://www.teidestars.com/en/products/teide-stars-tour-en?variant=53629429678413" target="_blank" rel="noopener">Teide Stars 预约</a></article>
+<section id="itinerary"><h2>每日行程 · 1月30日–2月9日</h2><p class="sub">巴黎2晚（市中心区域待选）；特内里费4晚（2、3日Abama，4、5日Tivoli按候选规划）；大陆段暂定，时间均为各地当地时间。</p><div class="days">
+<article class="day" id="jan30"><div class="date">30 JAN · 上海出发</div><h3>夜间跨洲航班 · 上海 → 巴黎</h3><span class="tag">31日抵达巴黎 · 日期已确认</span><div class="trip-links"><a href="#overview" data-show="jan30">在地图上看路线</a><a href="#routes" data-show="jan30">当天交通</a></div><ul><li>1月30日从上海出发，1月31日早晨到巴黎；具体起降时间、机场、航站楼及实际承运方以机票为准。</li><li>按机票与承运方要求提前办理值机、托运和出境手续；飞机上尽量休息，抵达后按巴黎当地时间吃饭睡觉。</li><li>提前下载巴黎离线地图、酒店地址与景点预约，预留首日入境和提取行李的缓冲。</li></ul></article>
+<article class="day" id="jan31"><div class="date">31 JAN · 巴黎 · 周日</div><h3>抵达、塞纳河与奥赛美术馆</h3><span class="tag">市中心 · Châtelet / Louvre 区域（待定）</span><span class="tag">奥赛建议14:00 · 未预约</span>
+<p>奥赛周一闭馆，所以把最想去的美术馆放在抵达当天的下午。周日上午不安排不可改的门票，避免跨洲航班延误和时差。</p>
+<div class="stages"><div><b>上午　机场进城</b><span>入境、取行李，酒店寄存；不要把上午排满。</span></div><div><b>14:00–17:15　奥赛</b><span>至少3小时，印象派为核心，可看当期特别展。</span></div><div><b>17:30–20:00　塞纳河</b><span>河岸散步、圣日耳曼晚餐，早点睡。</span></div></div>
+<div class="trip-links"><a href="#overview" data-show="jan31">在地图上看路线</a><a href="#routes" data-show="jan31">当天交通</a><a href="https://billetterie.musee-orsay.fr/admission-to-the-musee-d-orsay-visite-css5-museeorsay-lgen-pg51-ei1100509.html" target="_blank" rel="noopener">奥赛官方预约</a><a href="https://www.musee-orsay.fr/en/visit" target="_blank" rel="noopener">开放与票价</a></div>
+<ul class="schedule"><li><strong>早晨–11:00　机场、入城</strong>如落地CDG，在机场按RER B标志乘往巴黎方向至 Châtelet–Les Halles（车程约35–45分钟，不含等车和机场步行），再步行约5–15分钟到市中心候选酒店；行李多优先正规出租车直达酒店（约45–75分钟，视路况）。如实际机场为ORY，地铁14号线至Châtelet约25分钟，再步行至酒店；均需确认机票。向酒店确认提前寄存或入住。</li><li><strong>11:00–12:15　西岱岛</strong>如果出机场顺利，走到塞纳河、西岱岛，在 <a href="https://www.notredamedeparis.fr/en/visit/practical-information/" target="_blank" rel="noopener">巴黎圣母院</a>外观拍照。周日上午有弥撒、人流较多，暂不排队进教堂；可等当天免费预约的情况。Châtelet到圣母院约1公里/15分钟。</li><li><strong>12:15–13:30　午餐与步行</strong>圣米歇尔/圣日耳曼咖啡馆用简餐，沿塞纳河南岸向西步行至奥赛约1.8公里/25–30分钟；疲劳时直接出租车到美术馆入口。13:30–13:45到馆，留安检时间。</li><li><strong>14:00–17:15　奥赛美术馆</strong>先上五层看莫奈、雷诺阿、德加、塞尚、梵高等印象派及后印象派经典（展出以当日为准），再看底层雕塑、米勒/库尔贝及火车站建筑；可留30–45分钟看当天仍在展出的 Mary Cassatt 或 Bartholdi 特展，均计划于1月31日结束。馆方正在改造部分空间，展厅及作品可能调整。</li><li><strong>17:15–18:15　塞纳河与入住</strong>从奥赛步行到 Pont Royal 或河畔看卢浮宫外景，冬日天黑较早。酒店取房、洗漱；如已经很累，直接打车回酒店。</li><li><strong>18:30–20:00　晚餐</strong>市中心或圣日耳曼附近找法式小酒馆，吃完早点休息。若次日还要参观卢浮宫，今晚不再追加铁塔登高或长途游览。</li></ul>
+<div class="info"><strong>奥赛预约：</strong><p>1月31日为周日，不是每月首个周日，推荐普通成人定时票14:00（备选14:30；官方日历实时余位未确认）。现行官网网上全价€16/人，两人€32。周日正常9:30–18:00，17:00停止入场、17:30展厅开始清场；2月1日周一闭馆。如航班延误，先查看15:00前的可用安排，不承诺晚到一定放行；只有2月2日下午/晚班飞岛且留足机场缓冲时，才考虑2月2日上午9:30作为备选。<a href="https://www.musee-orsay.fr/en/Visit/rates" target="_blank" rel="noopener">官方票价</a> · <a href="https://billetterie.musee-orsay.fr/" target="_blank" rel="noopener">购票首页</a></p><p>2027年巴黎地铁/RER市内普通单程€2.60，机场专票€14.90/人；普通市内票不能用于CDG和Orly机场站。住宿未确定前最后一段步行时间仅为区域估计。<a href="https://www.iledefrance-mobilites.fr/en/tarifs-titres-de-transport-en-commun" target="_blank" rel="noopener">官方2027交通价格</a></p></div></article>
+<article class="day" id="feb01"><div class="date">01 FEB · 巴黎 · 周一</div><h3>卢浮宫、巴黎经典城市轴线与铁塔</h3><span class="tag">市中心第二晚</span><span class="tag">卢浮宫可选 · 未订</span>
+<div class="trip-links"><a href="#overview" data-show="feb01">在地图上看路线</a><a href="#routes" data-show="feb01">当天交通</a><a href="https://ticket.louvre.fr/en" target="_blank" rel="noopener">卢浮宫官方预约</a><a href="https://ticket.toureiffel.paris/en" target="_blank" rel="noopener">铁塔登高预约（可选）</a></div>
+<ul class="schedule"><li><strong>09:00–12:00　卢浮宫</strong>从 Châtelet/Louvre 住宿区域步行约10–20分钟，或地铁1/7号线 Palais Royal–Musée du Louvre 站出站约200–400米/3–6分钟至入口。建议09:00或09:30票，选蒙娜丽莎、胜利女神、米洛的维纳斯及法国绘画，不求走完整馆；周一开馆、周二闭馆。若不想连续看两间博物馆，可改为 Palais Royal、卢浮宫庭院与杜乐丽花园散步。</li><li><strong>12:00–13:00　午餐</strong>卢浮宫/Palais Royal 附近用餐。</li><li><strong>13:00–14:00　杜乐丽 → 协和广场</strong>从金字塔步行穿过杜乐丽花园至协和广场，约1.3公里/20–30分钟，留时间拍照、喝咖啡。</li><li><strong>14:00–15:30　香榭丽舍、凯旋门</strong>沿香榭丽舍大道向西约2公里/30分钟（连停留约1小时）；体力不足时从Concorde乘地铁1号线到 Charles de Gaulle–Étoile，出站走地下通道至凯旋门附近约200–400米/3–7分钟。凯旋门仅外观，不必再预约登顶。</li><li><strong>15:30–17:30　特罗卡德罗与埃菲尔铁塔</strong>从 Étoile 乘地铁6号线到 Trocadéro，出站约300米/5分钟到广场；拍完照可步行过耶拿桥到铁塔约1公里/15–20分钟，冬季天色渐暗。想登高再预约16:30左右，时间和是否开放看官网；否则外观即可。</li><li><strong>17:30–20:00　河岸与晚餐</strong>想看夜景可从铁塔附近散步，或坐1小时塞纳河游船（只作备选，须先核查运营时刻）。晚上回市中心吃晚餐，准备次日飞行和退房。</li></ul><div class="info"><strong>门票：</strong><p>卢浮宫官网目前非欧洲经济区游客全价€32/人，两人€64，普通票建议提前预约；不想连续进馆就不买。铁塔若只在广场拍照不需要门票，登高才需单独预约。<a href="https://www.louvre.fr/en/visit/tickets-and-prices" target="_blank" rel="noopener">卢浮宫票价及参观</a> · <a href="https://www.toureiffel.paris/en/rates-opening-times" target="_blank" rel="noopener">铁塔开放与票价</a></p><p>对巴黎只有两天而言，更推荐这条由东向西的路线，不再去凡尔赛或远郊。如果周日未进圣母院且很想参观，可周一早上先查<a href="https://www.notredamedeparis.fr/en/visit/reservation-free/" target="_blank" rel="noopener">官方免费当日预约</a>，并顺延/取消卢浮宫。</p></div></article>
+<article class="day" id="feb02"><div class="date">02 FEB · 抵达</div><h3>巴黎退房、飞特内里费、入住与专业观星</h3><span class="tag">巴黎→特内里费航班待定</span><span class="tag">Ritz-Carlton Abama</span><div class="trip-links"><a href="#overview" data-show="feb02">在地图上看路线</a><a href="#routes" data-show="feb02">当天交通</a></div><ul class="schedule"><li><strong>巴黎当地时间 · 上午</strong>退房。优先寻找早/中午直飞TFS方案，航班号与出发机场待定；如从ORY出发，Châtelet地铁14号线约25分钟；CDG走RER B约35–45分钟。按承运航空公司建议到机场，结合行李和路况倒推酒店出发时间。</li><li><strong>特内里费当地时间 · 建议15:00–15:30前落地</strong>到机场、取车并入岛酒店；巴黎比特内里费快1小时。TFS到Abama约30–35分钟，TFN约60–75分钟，另计行李、取车和排队。2日为当地节日，确认租车柜台营业与取车时段。</li><li><strong>18:30 左右 · 仅在体力和时间允许时</strong>从酒店开往观星集合点，20:00 Teide Stars英语观星（建议场次，约1小时）。提前穿暖，实际集合点以通知为准。若航班晚/延误，不赶山路；可优先取消或换期，酒店休息。</li></ul><a href="https://www.teidestars.com/en/products/teide-stars-tour-en?variant=53629429678413" target="_blank" rel="noopener">Teide Stars 预约</a></article>
 <article class="day" id="feb03"><div class="date">03 FEB · 峡谷与西海岸</div><h3>Masca 徒步 + 巨人悬崖 + 度假</h3><span class="tag">Ritz-Carlton Abama</span><span class="tag">计划场次 · 未确认出票</span><div class="trip-links"><a href="#overview" data-show="feb03">在地图上看路线</a><a href="#routes" data-show="feb03">当天交通</a></div><ul class="schedule"><li><strong>07:20–08:00</strong> 从丽思出发，自驾约23公里至 <a href="https://maps.app.goo.gl/Zyzcr51Smch8qRWE7" target="_blank" rel="noopener">Santiago del Teide 指定停车场</a>，07:50左右停车，再步行约10分钟至 <a href="https://maps.app.goo.gl/EWsFmsYdZXnrzLor6" target="_blank" rel="noopener">4692公交站</a>。</li><li><strong>08:10–09:00</strong> 计划乘355公交约20分钟到 Masca 村；上车买票、留好票据，09:00前到游客中心签到。</li><li><strong>09:30–13:00</strong> 单程下行约5公里、下降约750米，官方估时约4小时；尽量13:00前到码头，但不得为赶船加快危险路段。</li><li><strong>13:30–14:00</strong> 乘 Marítima Acantilados 船前往 Los Gigantes，预计船程20–30分钟，以实际海况为准。</li><li><strong>14:00–15:00</strong> Los Gigantes 港口海鲜午餐。</li><li><strong>15:00–15:30</strong> 步行至港口旁 <a href="https://www.webtenerife.co.uk/what-see/beaches/playa-de-los-guios/" target="_blank" rel="noopener">Playa de Los Guíos 黑沙滩</a>，仰望巨人悬崖、拍照。仅在开放且海况安全时入水。</li><li><strong>15:30–16:00</strong> 打车约22–25分钟回 Santiago del Teide 停车场取车，也可乘325/462路（另计等车时间）。</li><li><strong>16:15–16:40</strong> 自驾到 <a href="https://www.webtenerife.com/que-visitar/miradores/mirador-archipenque/" target="_blank" rel="noopener">Mirador de Archipenque 观景台</a>，俯瞰海港与悬崖，免费；若停车困难可略过。</li><li><strong>17:00左右</strong> 回丽思卡尔顿，休息、泳池或海边日落。<a href="https://www.ritzcarlton.com/en/hotels/tfsrz-the-ritz-carlton-abama/spa/" target="_blank" rel="noopener">酒店SPA</a> 可选，水疗设施参考€30/人，通常18:00关闭，按摩另预约。</li></ul><div class="info masca-note"><strong>预约组合：09:30 徒步 + 13:30 船</strong><p>两人峡谷票€81.32 + 船票€50 = €131.32（公交、出租车及餐饮另付）。这是规定允许的最长4小时间隔，并非保证登船；请购票前确认码头登船截止与迟到处理。携带护照、两张预约、公交票、合规徒步鞋及每人至少1.5L水。</p><p>如天气导致步道或码头关闭，遵从景区现场安排；备选为山村观景或酒店休息。</p><a href="https://www.caminobarrancodemasca.com/en/booking/experience/705/" target="_blank" rel="noopener">预约峡谷</a> · <a href="https://mascawatertaxi.com/en/reservas/" target="_blank" rel="noopener">预约船票</a> · <a href="https://www.caminobarrancodemasca.com/en/masca-today/" target="_blank" rel="noopener">实时开放</a></div></article>
 <article class="day" id="feb04">
 <div class="date">04 FEB · 西北海岸与换酒店</div>
@@ -211,18 +224,24 @@ button:focus-visible,a:focus-visible{outline:3px solid #bf662e;outline-offset:3p
 <strong>天气备用方案</strong><p>4 日下午先查 <a href="https://www.volcanoteide.com/en/how-s-the-weather-on-mt-teide-today" target="_blank" rel="noopener">Teide Today</a>、<a href="https://www.tenerifeon.es/" target="_blank" rel="noopener">Tenerife ON</a> 及道路状态。按运营方现行规则，普通票一般可在 4 日当地时间 18:00 前免费改退，具体看所购票种。若只有 PNT10 关闭而缆车照常运行，请单独核对退票条件。5 日早上再查一次。若缆车停运，不临时改为徒步上山。仅在道路和景区开放时改游 Parador 和 Roques de García。若公园封闭，留在海岸休息，6 日按计划离岛。</p>
 <a href="https://www.volcanoteide.com/en/volcano_teide/independently/teide_cable_car" target="_blank" rel="noopener">官方缆车购票</a> · <a href="https://www.miteco.gob.es/es/parques-nacionales-oapn/red-parques-nacionales/parques-nacionales/teide/guia-visitante/itinerarios.html" target="_blank" rel="noopener">国家公园步道资料</a> · <a href="https://www.volcanoteide.com/en/manage_your_booking" target="_blank" rel="noopener">缆车改退</a> · <a href="https://www.volcanoteide.com/en/national_park" target="_blank" rel="noopener">火山景点官方介绍</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=28.254448%2C-16.625747&amp;destination=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;travelmode=driving&amp;waypoints=Parador+de+Las+Ca%C3%B1adas+del+Teide%7CMirador+de+La+Ruleta+Tenerife%7CMirador+del+Llano+de+Ucanca+Tenerife" target="_blank" rel="noopener">下山导航（经午餐点、岩石区与 Ucanca）</a></div></article>
 <article class="day" id="feb06">
-<div class="date">06 FEB · 离岛</div><h3>退房、还车与登机</h3>
-<p>早餐后检查证件、充电器和保险箱，退房后直接去机场。先看机票上的机场代码，再核对租车公司的还车地址。今天不安排跨岛游览或出海。</p>
+<div class="date">06 FEB · 离岛</div><h3>退房、还车与登机（后续瓦伦西亚暂定）</h3>
+<p>早餐后检查证件、充电器和保险箱，退房后直接去机场。先看机票上的机场代码，再核对租车公司的还车地址。今天不安排跨岛游览或出海。若仍按先前瓦伦西亚→巴塞罗那的计划，6日飞瓦伦西亚是合理衔接，具体航班与目的地未确认；抵达后先入住市中心，晚餐和休息。大陆时间比岛上快1小时。</p>
 <div class="trip-links"><a href="#overview" data-show="feb06">在地图上看路线</a><a href="#routes" data-show="feb06">当天交通</a></div><ul class="schedule">
 <li><strong>TFS　特内里费南机场</strong>从 Tivoli 出发约 24 公里，正常车程约 25 分钟。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;destination=Tenerife+South+Airport+TFS&amp;travelmode=driving" target="_blank" rel="noopener">前往南机场</a></li>
 <li><strong>TFN　特内里费北机场</strong>从 Tivoli 出发约 85 公里，车程约 55–70 分钟。出发前查早高峰路况。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Tivoli+La+Caleta+Tenerife+Resort%2C+Costa+Adeje&amp;destination=Tenerife+North+Airport+TFN&amp;travelmode=driving" target="_blank" rel="noopener">前往北机场</a></li>
 </ul>
 <div class="info"><strong>从航空公司建议到达航站楼的时间倒推</strong><p>先扣掉实时车程，再给加油、验车、还钥匙和步行留 45–60 分钟。若租车点在机场外，另加等车和接驳时间。具体时间以机票和租车订单为准。</p></div>
 </article>
+<article class="day" id="feb07"><div class="date">07 FEB · 瓦伦西亚 · 周日（暂定）</div><h3>瓦伦西亚老城、图里亚公园与艺术科学城</h3><span class="tag">按6日抵达瓦伦西亚规划 · 待确认</span><div class="trip-links"><a href="#overview" data-show="feb07">在地图上看路线</a><a href="#routes" data-show="feb07">当天交通</a><a href="https://www.visitvalencia.com/en" target="_blank" rel="noopener">瓦伦西亚旅游官网</a></div>
+<ul class="schedule"><li><strong>09:30–12:00</strong>在 Ciutat Vella 老城从市政广场散步到王后广场、瓦伦西亚主教座堂、圣女广场及丝绸交易所外观。周日中央市场闭门，把市场留给次日。</li><li><strong>12:30–14:00</strong>瓦伦西亚午餐，试正宗Paella Valenciana。周日热门餐厅建议提前预约，但餐厅未选定。</li><li><strong>14:00–15:30</strong>走到图里亚旧河床公园（老城到鲜花桥一带约1.5公里/20–25分钟），沿公园向艺术科学城走约2–3公里/30–45分钟；疲劳时直接打车。</li><li><strong>15:30–17:30</strong>看 Calatrava 设计的艺术科学城外观、人工水面、Hemisfèric和科学博物馆；想入馆或去Oceanogràfic水族馆则另外预约，需多留时间，优先二选一。</li><li><strong>18:00–20:00</strong>打车返回市中心，老城晚餐。第二天乘火车，提前确认出发车站。</li></ul><p class="sub">周日中央市场不营业；官方旅行建议<a href="https://blog.visitvalencia.com/en/10-facts-of-the-mercado-central-you-did-not-know" target="_blank" rel="noopener">周一至周六至15:00</a>。如想入丝绸交易所或教堂，按当日宗教活动及开放时间调整。</p></article>
+<article class="day" id="feb08"><div class="date">08 FEB · 瓦伦西亚 → 巴塞罗那（暂定）</div><h3>中央市场早餐 + Renfe直达 + 高迪城市街区</h3><span class="tag">火车、住宿均待确认</span><div class="trip-links"><a href="#overview" data-show="feb08">在地图上看路线</a><a href="#routes" data-show="feb08">当天交通</a><a href="https://www.renfe.com/es/en/inspirate/rutas/valencia-barcelona" target="_blank" rel="noopener">Renfe官方购票入口</a></div>
+<ul class="schedule"><li><strong>08:30–10:00</strong>如果仍在瓦伦西亚，逛 Mercado Central 中央市场，吃早餐、买水果；看旁边丝绸交易所外观。</li><li><strong>10:00–12:00</strong>回酒店退房，优先找10:30–12:30前后直达火车；早班则缩短市场行程或取消。市中心到 Estació del Nord 通常约5–20分钟步行；若为 Joaquín Sorolla，打车约10–20分钟或按实际位置步行。务必看票上站名，提前30–45分钟到站。</li><li><strong>午间/下午</strong>Renfe火车到 Barcelona Sants，约3–3.5小时，具体班次与余位以官网为准。出站后打车或乘地铁前往住宿，建议住 Eixample / Passeig de Gràcia / Plaça de Catalunya；最后步行距离按酒店确定。</li><li><strong>17:00–20:00</strong>若抵达够早，沿 Passeig de Gràcia 看巴特罗之家（外观）、米拉之家外观或在加泰罗尼亚广场、哥特区附近散步晚餐。若下午较晚列车，就直接入住吃饭，把高迪建筑留至9日。</li></ul><div class="info"><strong>别锁定未经确认的车次</strong><p>此前查过2月8日Renfe 09:06–12:24、15:02–18:19等参考场次，但尚未确认购买。结合周一中央市场建议优先选中午前后直达，如只能买到早班，保留巴塞罗那下午。圣家堂安排9日，不把跨城火车与不可改的参观票压在同一天。</p></div></article>
+<article class="day" id="feb09"><div class="date">09 FEB · 巴塞罗那（暂定）</div><h3>圣家堂 · 高迪建筑 · 哥特区</h3><span class="tag">圣家堂建议10:30–11:00 · 未见出票</span><div class="trip-links"><a href="#overview" data-show="feb09">在地图上看路线</a><a href="#routes" data-show="feb09">当天交通</a><a href="https://sagradafamilia.org/en/tickets-individuals" target="_blank" rel="noopener">圣家堂官方预约</a><a href="https://parkguell.barcelona/en/planning-your-visit" target="_blank" rel="noopener">古埃尔公园官方预约</a></div>
+<ul class="schedule"><li><strong>09:45–10:15</strong>从住宿出发。地铁L2/L5至 Sagrada Família站，出站约100–300米/2–5分钟至诞生立面Marina街官方入口，提前到场安检。</li><li><strong>10:30–12:15</strong>参观圣家堂，普通票含语音导览（支持语言以官网为准）；如选择登塔，按相应预约时间另留30–45分钟。只在官网购票。</li><li><strong>12:15–13:30</strong>圣家堂附近午餐。</li><li><strong>14:00–15:45</strong>古埃尔公园（建议14:00或14:30入场，必须确认余位）；从圣家堂打车到公园指定入口约15–25分钟，避免步行爬坡。看马赛克、柱廊、城市全景。可替换为巴特罗之家室内参观，冬季或下雨尤其适合，分别预约。</li><li><strong>16:00–20:00</strong>乘出租车回到哥特区，散步看巴塞罗那主教座堂外观与狭窄街巷，晚餐；如当天需离开，按航班/火车调整，取消非必要付费景点。</li></ul><div class="info"><strong>待办：</strong><p>圣家堂普通票现行官方€26/人，登塔€36/人，2人€52/€72（最终以官网订单为准）。建议2月9日上午先订；8日若想改去，可在确认火车、酒店寄存和实际抵达后再选。古埃尔公园如纳入行程也需预约，<a href="https://parkguell.barcelona/en/planning-your-visit/prices-and-times" target="_blank" rel="noopener">官方时段及票价</a>。9日后的住宿和返程未确定，本页不擅自安排。</p></div></article>
 </div></section>
-<section id="stay"><h2>住宿区域建议</h2><p class="sub">2 月 2、3 日住 Abama，4 日换到 La Caleta 连住两晚，6 日退房离岛。下列酒店用于规划路线，入住以订单为准。</p><div class="hotels"><article class="hotel"><h3>Ritz-Carlton Abama</h3><p>西海岸 · 靠近 Masca 换乘区、巨人悬崖及潜水中心。</p><a href="https://www.google.com/maps/search/?api=1&query=The+Ritz-Carlton+Tenerife+Abama" target="_blank" rel="noopener">酒店定位</a></article><article class="hotel"><h3>Tivoli La Caleta</h3><span class="tag">4、5 日 · 两晚</span><p>5 日上山和 6 日去机场的出发点，靠近海滨步道和餐饮区。</p><a href="https://www.tivolihotels.com/en/tivoli-la-caleta-tenerife" target="_blank" rel="noopener">官网</a></article><article class="hotel"><h3>La Caleta 其他候选</h3><p><a href="https://www.h10hotels.com/en/tenerife-hotels/h10-costa-adeje-palace/" target="_blank" rel="noopener">H10 Costa Adeje Palace</a>（性价比备选）</p><p><a href="https://www.barcelo.com/en-es/royal-hideaway-corales-beach/" target="_blank" rel="noopener">Royal Hideaway Corales Beach</a>（成人海景度假）</p></article></div></section>
-<section id="book"><h2>预约与官方信息</h2><p class="sub">PNT10 登顶许可已确认；其余未确认出票项目仅为规划参考，不代表已付款或锁定余位。</p><div class="links"><a href="https://www.teidestars.com/en/products/teide-stars-tour-en?variant=53629429678413" target="_blank" rel="noopener">01　观星团 · Teide Stars</a><a href="https://www.caminobarrancodemasca.com/en/booking/experience/705/" target="_blank" rel="noopener">02　Masca 峡谷步道</a><a href="https://mascawatertaxi.com/en/reservas/" target="_blank" rel="noopener">03　Masca 水上出租船（3日13:30计划）</a><a href="https://www.caminobarrancodemasca.com/en/collaborating-active-tourism-companies/transport-companies/" target="_blank" rel="noopener">04　船运公司官方排班</a><a href="https://www.volcanoteide.com/en/volcano_teide/independently/teide_cable_car" target="_blank" rel="noopener">05　泰德峰缆车（5日09:50建议）</a><a href="https://www.webtenerife.com/que-visitar/jardines-y-parques/parque-del-drago/" target="_blank" rel="noopener">06　千年龙血树公园</a><a href="https://whalewatchtenerife.org/whale-watching-tour/" target="_blank" rel="noopener">07　观鲸团（行程外备选）</a><a href="https://www.divingtenerife.co.uk/try-dive" target="_blank" rel="noopener">08　水肺潜水备选</a></div><div class="info"><strong>出发前检查：</strong>山地天气、封路、缆车与 PNT10 开放状况、Masca 港口和船班、必备装备；如潜水请遵照专业教练有关之后高海拔活动及乘机的安全间隔。</div></section>
-<footer>特内里费岛旅行参考指南 · 地点基于经纬度 · 距离与时间为估算。所有预订、日期、运营及天气以官方实时信息为准。地图与路线数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。道路走向由 <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> 估算，仅供行前参考，出发时请以实时导航和现场标志为准。</footer>
+<section id="stay"><h2>住宿区域建议</h2><p class="sub">巴黎、瓦伦西亚和巴塞罗那只选择区域；特内里费按已知住宿锚点规划。最终以订单为准。</p><div class="hotels"><article class="hotel"><h3>巴黎 · Châtelet / Louvre</h3><span class="tag">1/31、2/1两晚 · 候选区域</span><p>我首选这一区域，CDG RER B、ORY地铁14号线直达附近，步行可到塞纳河及卢浮宫、奥赛。选地铁站10分钟步行范围的酒店。圣日耳曼/奥德翁也是氛围更好的备选。</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Chatelet+Les+Halles+Paris" target="_blank" rel="noopener">区域定位</a></article><article class="hotel"><h3>Ritz-Carlton Abama</h3><p>西海岸 · 靠近 Masca 换乘区、巨人悬崖及潜水中心。</p><a href="https://www.google.com/maps/search/?api=1&query=The+Ritz-Carlton+Tenerife+Abama" target="_blank" rel="noopener">酒店定位</a></article><article class="hotel"><h3>Tivoli La Caleta</h3><span class="tag">4、5 日 · 两晚</span><p>5 日上山和 6 日去机场的出发点，靠近海滨步道和餐饮区。</p><a href="https://www.tivolihotels.com/en/tivoli-la-caleta-tenerife" target="_blank" rel="noopener">官网</a></article><article class="hotel"><h3>La Caleta 其他候选</h3><p><a href="https://www.h10hotels.com/en/tenerife-hotels/h10-costa-adeje-palace/" target="_blank" rel="noopener">H10 Costa Adeje Palace</a>（性价比备选）</p><p><a href="https://www.barcelo.com/en-es/royal-hideaway-corales-beach/" target="_blank" rel="noopener">Royal Hideaway Corales Beach</a>（成人海景度假）</p></article><article class="hotel"><h3>瓦伦西亚 · Ciutat Vella</h3><span class="tag">2/6、2/7（暂定）</span><p>市政广场或中央市场附近，早餐、老城及火车站衔接便利。</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Plaza+del+Ayuntamiento+Valencia" target="_blank" rel="noopener">区域定位</a></article><article class="hotel"><h3>巴塞罗那 · Eixample</h3><span class="tag">2/8起（暂定）</span><p>推荐 Passeig de Gràcia / Plaça de Catalunya，方便地铁、圣家堂与高迪建筑。</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Passeig+de+Gracia+Barcelona" target="_blank" rel="noopener">区域定位</a></article></div></section>
+<section id="book"><h2>预约与官方信息</h2><p class="sub">PNT10 登顶许可已确认；其余未确认出票项目仅为规划参考，不代表已付款或锁定余位。</p><div class="links"><a href="https://billetterie.musee-orsay.fr/" target="_blank" rel="noopener">巴黎 · 奥赛（1/31 14:00建议）</a><a href="https://ticket.louvre.fr/en" target="_blank" rel="noopener">巴黎 · 卢浮宫（2/1 上午可选）</a><a href="https://ticket.toureiffel.paris/en" target="_blank" rel="noopener">巴黎 · 铁塔登高（2/1 可选）</a><a href="https://www.notredamedeparis.fr/en/visit/reservation-free/" target="_blank" rel="noopener">巴黎 · 圣母院当日免费预约</a><a href="https://www.renfe.com/es/en/inspirate/rutas/valencia-barcelona" target="_blank" rel="noopener">Renfe · 2/8 瓦伦西亚→巴塞罗那（待定）</a><a href="https://sagradafamilia.org/en/tickets-individuals" target="_blank" rel="noopener">巴塞罗那 · 圣家堂（2/9 上午建议）</a><a href="https://parkguell.barcelona/en/planning-your-visit" target="_blank" rel="noopener">巴塞罗那 · 古埃尔公园（可选）</a><a href="https://www.teidestars.com/en/products/teide-stars-tour-en?variant=53629429678413" target="_blank" rel="noopener">01　观星团 · Teide Stars</a><a href="https://www.caminobarrancodemasca.com/en/booking/experience/705/" target="_blank" rel="noopener">02　Masca 峡谷步道</a><a href="https://mascawatertaxi.com/en/reservas/" target="_blank" rel="noopener">03　Masca 水上出租船（3日13:30计划）</a><a href="https://www.caminobarrancodemasca.com/en/collaborating-active-tourism-companies/transport-companies/" target="_blank" rel="noopener">04　船运公司官方排班</a><a href="https://www.volcanoteide.com/en/volcano_teide/independently/teide_cable_car" target="_blank" rel="noopener">05　泰德峰缆车（5日09:50建议）</a><a href="https://www.webtenerife.com/que-visitar/jardines-y-parques/parque-del-drago/" target="_blank" rel="noopener">06　千年龙血树公园</a><a href="https://whalewatchtenerife.org/whale-watching-tour/" target="_blank" rel="noopener">07　观鲸团（行程外备选）</a><a href="https://www.divingtenerife.co.uk/try-dive" target="_blank" rel="noopener">08　水肺潜水备选</a></div><div class="info"><strong>出发前检查：</strong>山地天气、封路、缆车与 PNT10 开放状况、Masca 港口和船班、必备装备；如潜水请遵照专业教练有关之后高海拔活动及乘机的安全间隔。</div></section>
+<footer>法国 · 西班牙旅行参考指南 · 地点基于经纬度 · 距离与时间为估算。所有预订、日期、运营及天气以官方实时信息为准。地图与路线数据 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。道路走向由 <a href="https://project-osrm.org/" target="_blank" rel="noopener">OSRM</a> 估算，仅供行前参考，出发时请以实时导航和现场标志为准。</footer>
 </main>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="./drives.js?v=5days"></script>
@@ -245,7 +264,35 @@ const points=[
 [15,"Playa de Los Guíos 黑沙滩",28.24749,-16.84068,"coast","2月3日15:00–15:30，港口旁步行可达；黑色火山沙、近距离巨人悬崖，入水需看海况。"],
 [16,"Mirador de Archipenque 观景台",28.24034,-16.83698,"coast","2月3日16:15–16:40，取车后顺路停留，免费俯瞰港口和巨人悬崖；停车位有限。"],
 [17,"Parador de Las Cañadas del Teide",28.22448,-16.62712,"teide","国家公园内山景酒店餐厅。2 月 5 日建议 13:30 午餐，距缆车下站约 4 公里。"],
-[18,"Mirador del Llano de Ucanca",28.21134,-16.63513,"teide","2 月 5 日 15:20–15:45，TF-21公路观景台；可看到火山盆地、泰德和Pico Viejo，距缆车约6.4公里。"]
+[18,"Mirador del Llano de Ucanca",28.21134,-16.63513,"teide","2 月 5 日 15:20–15:45，TF-21公路观景台；可看到火山盆地、泰德和Pico Viejo，距缆车约6.4公里。"],
+[19,"上海 · 出发城市",31.2304,121.4737,"origin","1/30离开上海，1/31抵达巴黎，具体机场和航站楼以机票为准。"],
+[20,"Paris CDG 戴高乐机场",49.0097,2.5479,"paris","RER B到Châtelet–Les Halles，实际机场以机票为准。"],
+[21,"Châtelet / Les Halles 市中心候选住宿",48.8615,2.3469,"paris","1/31、2/1两晚建议区域，酒店待选。"],
+[22,"Notre-Dame 巴黎圣母院",48.853,2.3499,"paris","1/31上午如时间充足看外观，免费预约临近到访才开放。"],
+[23,"Musée d'Orsay 奥赛美术馆",48.85997,2.32656,"paris","1/31周日下午14:00建议参观，周一闭馆。重点印象派；普通成人€16，余位待查。"],
+[24,"Musée du Louvre 卢浮宫",48.86061,2.33764,"paris","2/1周一09:00–12:00可选，非EEA成人€32；也可看庭院。"],
+[25,"Jardin des Tuileries 杜乐丽花园",48.86371,2.32712,"paris","2/1从卢浮宫步行向西经花园。"],
+[26,"Place de la Concorde 协和广场",48.8656,2.3212,"paris","2/1城市轴线中间站，步行或地铁1号线去凯旋门。"],
+[27,"Arc de Triomphe 凯旋门",48.8738,2.295,"paris","2/1下午外观，随后Étoile乘6号线到Trocadéro。"],
+[28,"Trocadéro 特罗卡德罗",48.8629,2.287,"paris","2/1 15:30后拍铁塔全景，步行过桥。"],
+[29,"Tour Eiffel 埃菲尔铁塔",48.8584,2.2945,"paris","2/1下午外观，登塔另预约。"],
+[30,"Paris ORY 奥利机场",48.7262,2.3652,"paris","巴黎机场备选，Châtelet地铁14号线约25分钟。"],
+[31,"VLC 瓦伦西亚机场",39.4893,-0.4816,"valencia","2/6若飞瓦伦西亚则在此抵达（航班待定）。"],
+[32,"Plaça de l'Ajuntament 市政广场",39.4699,-0.3763,"valencia","暂定2/6–8旧城住宿区域。"],
+[33,"Valencia Cathedral 主教座堂",39.4751,-0.3751,"valencia","2/7看老城，内部开放视当日公告。"],
+[34,"La Lonja de la Seda 丝绸交易所",39.4744,-0.3783,"valencia","2/7外观，入内核对时段。"],
+[35,"Mercado Central 中央市场",39.4736,-0.3785,"valencia","周日闭门，2/8周一上午看市场。"],
+[36,"Jardín del Turia 图里亚公园",39.4712,-0.3644,"valencia","鲜花桥附近步行进入公园，向艺术科学城漫步。"],
+[37,"Ciutat de les Arts i les Ciències 艺术科学城",39.4549,-0.3505,"valencia","2/7下午看建筑群，室内另预约。"],
+[38,"València Estació del Nord 北站",39.4666,-0.3775,"valencia","2/8可能的火车站，核对票面。"],
+[39,"València Joaquín Sorolla 高铁站",39.4594,-0.3835,"valencia","2/8可能的火车站，核对票面。"],
+[40,"Barcelona Sants 巴塞罗那站",41.3789,2.1404,"barcelona","2/8乘直达火车抵达（暂定）。"],
+[41,"Plaça de Catalunya 加泰罗尼亚广场",41.387,2.17,"barcelona","Eixample / 市中心候选住宿区域。"],
+[42,"Casa Batlló 巴特罗之家",41.3917,2.1649,"barcelona","2/8外观，室内另订，可作为雨天备选。"],
+[43,"Barri Gòtic 哥特区",41.3839,2.1762,"barcelona","2/8或9散步看老街及主教座堂外观。"],
+[44,"Sagrada Família 圣家堂",41.4036,2.1744,"barcelona","2/9上午建议参观，出票待确认。"],
+[45,"Park Güell 古埃尔公园",41.4145,2.1527,"barcelona","2/9下午可选，建议14:00/14:30预约。"],
+[46,"Casa Milà 米拉之家",41.3952,2.162,"barcelona","沿Passeig de Gràcia看建筑外观。"]
 ];
 // The selected date is shared by the map and the transport table.
 // Arrival and departure airports are independent examples.
@@ -255,11 +302,17 @@ const airportInfo={
   TFN:{id:14,name:"北机场 TFN",arrive:["约 96–99 km","约 60–75 分钟"],depart:["约 85 km","约 55–70 分钟"]}
 };
 const days={
-  feb02:{day:2,label:"抵达",name:"抵达、入住与观星"},
+  jan30:{month:1,day:30,label:"出发",name:"上海→巴黎"},
+  jan31:{month:1,day:31,label:"奥赛",name:"巴黎 · 抵达与奥赛"},
+  feb01:{day:1,label:"巴黎",name:"巴黎 · 卢浮宫与铁塔"},
+  feb02:{day:2,label:"飞往岛上",name:"巴黎→特内里费 · 抵达与观星"},
   feb03:{day:3,label:"峡谷",name:"Masca 峡谷与巨人悬崖"},
   feb04:{day:4,label:"西北岸",name:"西北海岸与换酒店"},
   feb05:{day:5,label:"泰德峰",name:"泰德峰与火山公路"},
-  feb06:{day:6,label:"离岛",name:"退房、还车与离岛"}
+  feb06:{day:6,label:"离岛",name:"退房、还车 · 后续瓦伦西亚暂定"},
+  feb07:{day:7,label:"瓦伦西亚",name:"瓦伦西亚 · 老城与艺术科学城（暂定）"},
+  feb08:{day:8,label:"火车",name:"瓦伦西亚→巴塞罗那（暂定）"},
+  feb09:{day:9,label:"圣家堂",name:"巴塞罗那 · 圣家堂与高迪（暂定）"}
 };
 const styles={
   drive:{label:"自驾",color:"#a24527"},
@@ -267,19 +320,21 @@ const styles={
   taxi:{label:"出租车",color:"#803976",dash:"10 5"},
   foot:{label:"步行示意",color:"#126445",dash:"3 6"},
   boat:{label:"乘船示意",color:"#0959a3",dash:"8 6"},
-  peak:{label:"缆车与徒步示意",color:"#684495",dash:"6 5"}
+  peak:{label:"缆车与徒步示意",color:"#684495",dash:"6 5"},flight:{label:"跨城飞行示意",color:"#455a9d",dash:"12 6"},metro:{label:"地铁/市内交通示意",color:"#9c4667",dash:"7 5"},train:{label:"火车示意",color:"#405f9a",dash:"8 5"}
 };
 const coords=id=>points.find(p=>p[0]===id).slice(2,4);
 const segment=(mode,path)=>({mode,path,style:styles[mode]});
 const road=(key,mode="drive")=>segment(mode,window.drivePaths?.[key]||[]);
+const extraTrips={"jan30":{"ids":[19,20,21],"title":"上海 · 巴黎抵达（机场示例）","paths":[["flight",[19,20]],["metro",[20,21]]],"rows":[["上海→巴黎","国际航班","跨洲","1/30出发，1/31早晨抵达"],["巴黎机场→市中心","RER/地铁/出租车","视机场","约25–75分钟，另计入境取行李"]],"tip":"上海市中心和CDG仅为出发城市及机场示意，具体机场与航站楼以机票为准。"},"jan31":{"ids":[21,22,23],"title":"巴黎市中心 · 西岱岛 · 奥赛 · 河岸回酒店","paths":[["foot",[21,22,23,21]]],"rows":[["CDG → Châtelet–Les Halles","RER B","—","约35–45分钟；站到酒店区域5–15分钟"],["ORY → Châtelet","地铁14","—","约25分钟；站到酒店区域5–15分钟"],["CDG → 住宿","出租车","—","约45–75分钟"],["市中心 → 巴黎圣母院","步行","约1 km","15分钟"],["圣母院 → 奥赛","步行/出租车","约1.8 km","步行25–30分钟"],["奥赛 → 市中心","步行/出租车","约2 km","步行25–35分钟"]],"tip":"奥赛优先1/31周日；周一闭馆。到馆提前安检。市区虚线仅表示景点连接。"},"feb01":{"ids":[21,24,25,26,27,28,29],"title":"市中心 · 卢浮宫 · 杜乐丽 · 协和广场 · 凯旋门 · 铁塔","paths":[["foot",[21,24,25,26,27]],["metro",[27,28]],["foot",[28,29]],["metro",[29,21]]],"rows":[["住宿→卢浮宫","步行","约1–1.5 km","10–20分钟"],["卢浮宫→协和广场","步行","约1.3 km","20–30分钟"],["协和广场→凯旋门","步行/地铁1","约2 km","步行约30分钟；Étoile下车步行3–7分钟"],["Étoile→Trocadéro","地铁6","—","约5–10分钟；步行300米/5分钟"],["Trocadéro→铁塔","步行","约1 km","15–20分钟"],["铁塔→住宿","地铁/出租车","视酒店","约25–40分钟"]],"tip":"由东向西的城市轴线。卢浮宫、铁塔内场均可选预约。"},"feb07":{"ids":[32,33,34,36,37],"title":"瓦伦西亚 · 老城 · 图里亚公园 · 艺术科学城（暂定）","paths":[["foot",[32,33,34,36,37]],["taxi",[37,32]]],"rows":[["市政广场→教堂/丝绸交易所","步行","约1.5 km环线","25分钟纯步行，游览约2小时"],["老城→图里亚公园","步行","约1.5 km","20–25分钟"],["图里亚公园→艺术科学城","步行","约2–3 km","30–45分钟"],["艺术科学城→市中心","出租车","约4 km","15–25分钟"]],"tip":"周日中央市场关闭，瓦伦西亚段暂定。"},"feb08":{"ids":[32,35,38,39,40,41,42,46,43],"title":"瓦伦西亚中央市场 · 火车 · 巴塞罗那市中心（暂定）","paths":[["foot",[32,35,38]],["train",[38,40]],["metro",[40,41]],["foot",[41,42,46]],["foot",[41,43]]],"rows":[["市中心↔中央市场","步行","约0.5–1 km","5–15分钟"],["酒店→Nord或Joaquín Sorolla","步行/出租车","视酒店","5–20分钟；看实际站名"],["València→Barcelona Sants","Renfe直达","—","约3–3.5小时"],["Sants→住宿区","地铁/出租车","—","约15–25分钟，另计最后步行"],["加泰广场→巴特罗/米拉之家","步行","约1–1.5 km","15–20分钟"]],"tip":"铁路虚线仅示意；Nord及Joaquín Sorolla车站以车票为准。车票未确认。"},"feb09":{"ids":[41,44,45,42,43],"title":"巴塞罗那 · 圣家堂 · 古埃尔公园 · 哥特区（暂定）","paths":[["metro",[41,44]],["taxi",[44,45]],["taxi",[45,43]],["foot",[43,41]]],"rows":[["住宿→Sagrada Família","地铁L2/L5或出租车","—","15–25分钟；出站步行2–5分钟"],["圣家堂→古埃尔公园","出租车","约3 km","15–25分钟"],["古埃尔公园→哥特区","出租车","约5–6 km","20–30分钟"],["哥特区→住宿","步行/地铁","约1–2 km","15–25分钟"]],"tip":"建议9日上午预约圣家堂。公园可选，返程日期待定。"}};
 function makeTrip(id){
+  if(extraTrips[id]){const t=extraTrips[id];return {...t,paths:t.paths.map(([mode,ids])=>segment(mode,ids.map(coords)))};}
   const code=airports[id], airport=airportInfo[code];
   switch(id){
     case "feb02":return {
-      ids:[airport.id,1,3],
-      title:airport.name+" · 丽思 Abama · 观星往返",
-      paths:[road("in"+code),road("stars")],
-      rows:[
+      ids:[21,20,30,airport.id,1,3],
+      title:"巴黎 · "+airport.name+" · 丽思 Abama · 观星（视落地时间）",
+      paths:[segment("flight",[coords(21),coords(airport.id)]),road("in"+code),road("stars")],
+      rows:[["巴黎市中心→ORY或CDG","地铁14/RER B","—","约25/35–45分钟，另计步行等候"],["巴黎→特内里费","飞机","直飞优先","约4–5小时，具体航班待定；拨慢1小时"],
         [airport.name+" → 丽思 Abama","取车自驾",...airport.arrive],
         ["丽思 Abama → La Ruleta 观星区","自驾","约 49 km","约 45–60 分钟"],
         ["观星区 → 丽思 Abama","自驾","约 48 km","约 55 分钟"]
@@ -341,29 +396,30 @@ function makeTrip(id){
       tip:"主线往返自驾约 117 公里。若西线受限，确认南线开放后可改经 Vilaflor，酒店到下站约 54 公里，纯车程约 60 分钟。"
     };
     case "feb06":return {
-      ids:[2,airport.id],
-      title:"Tivoli La Caleta · "+airport.name+" · 还车离岛",
-      paths:[road("out"+code)],
+      ids:[2,airport.id,31,32],
+      title:"Tivoli La Caleta · "+airport.name+" · 瓦伦西亚暂定",
+      paths:[road("out"+code),segment("flight",[coords(airport.id),coords(31)]),segment("metro",[coords(31),coords(32)])],
       rows:[
         ["Tivoli La Caleta → "+airport.name,"自驾",...airport.depart],
-        ["加油、还车 → 航站楼","还车与步行","—","预留 45–60 分钟"]
+        ["加油、还车 → 航站楼","还车与步行","—","预留 45–60 分钟"],["特内里费→瓦伦西亚（暂定）","飞机","—","航班待定，进入大陆时间拨快1小时"],["VLC机场→市中心","地铁/出租车","约8–10 km","约25–40分钟（估计）"]
       ],
       tip:"先按机票确认机场，再按租车订单确认还车地址。若在机场外还车，另加等车和接驳时间。"
     };
   }
 }
-const color={coast:"#237766",north:"#a65d34",teide:"#77529d",airport:"#326e9f"},cat={coast:"西南海岸",north:"西北部",teide:"泰德火山",airport:"机场"};
+const color={coast:"#237766",north:"#a65d34",teide:"#77529d",airport:"#326e9f",origin:"#485e76",paris:"#9d4362",valencia:"#bb7830",barcelona:"#426b96"},cat={coast:"西南海岸",north:"西北部",teide:"泰德火山",airport:"机场",origin:"上海",paris:"巴黎",valencia:"瓦伦西亚",barcelona:"巴塞罗那"};
 const nav=p=>"https://www.google.com/maps/search/?api=1&query="+(p[4]==="airport"?encodeURIComponent(p[0]===13?"Tenerife South Airport TFS":"Tenerife North Airport TFN"):p[2]+","+p[3]);
 const get=id=>document.getElementById(id);
 const list=get("locations"),svg=get("fallback"),detail=get("detail");
 const dayFromHash=()=>Object.hasOwn(days,location.hash.slice(1))?location.hash.slice(1):null;
-let activeDay=dayFromHash()||"feb02",filter=activeDay,trip=makeTrip(activeDay);
+let activeDay=dayFromHash()||"jan31",filter=activeDay,trip=makeTrip(activeDay);
 let map,markers={},routeLayer,selected=trip.ids[0];
 const dayView=()=>filter===activeDay;
-const visible=p=>filter==="all"||(dayView()?trip.ids.includes(p[0]):p[4]===filter);
-const shown=()=>dayView()?trip.ids.map(id=>points.find(p=>p[0]===id)):points.filter(visible);
-const tracks=()=>dayView()?trip.paths.filter(s=>s.path.length):[];
-const dateName=()=> "2 月 "+days[activeDay].day+" 日";
+const journeyIds=[19,21,1,32,41];
+const visible=p=>filter==="journey"?journeyIds.includes(p[0]):filter==="all"?p[0]<=18:(dayView()?trip.ids.includes(p[0]):p[4]===filter);
+const shown=()=>dayView()?trip.ids.map(id=>points.find(p=>p[0]===id)):filter==="journey"?journeyIds.map(id=>points.find(p=>p[0]===id)):points.filter(visible);
+const tracks=()=>filter==="journey"?[segment("flight",[coords(19),coords(21),coords(1),coords(32)]),segment("train",[coords(32),coords(41)])]:dayView()?trip.paths.filter(s=>s.path.length):[];
+const dateName=()=> (days[activeDay].month||2)+" 月 "+days[activeDay].day+" 日";
 const dateBars=[get("map-days"),get("route-days")];
 const airportBars=[get("map-airports"),get("table-airports")];
 for(const bar of dateBars){
@@ -374,8 +430,8 @@ for(const bar of dateBars){
     btn.dataset.day=key;
     if(isMap)btn.dataset.filter=key;
     btn.setAttribute("aria-controls",isMap?"map locations routebody":"routebody map locations");
-    btn.setAttribute("aria-label","2月"+day.day+"日 · "+day.name);
-    btn.innerHTML="<strong>2月"+day.day+"日</strong><span>"+day.label+"</span>";
+    btn.setAttribute("aria-label",(day.month||2)+"月"+day.day+"日 · "+day.name);
+    btn.innerHTML="<strong>"+(day.month||2)+"月"+day.day+"日</strong><span>"+day.label+"</span>";
     btn.onclick=()=>keepPosition(btn,()=>chooseDay(key));
     bar.append(btn);
   });
@@ -445,8 +501,8 @@ function drawFallback(){
   const bounds=stops.map(p=>p.slice(2,4)).concat(tracks().flatMap(t=>t.path));
   const lat=bounds.map(p=>p[0]),lon=bounds.map(p=>p[1]);
   const cy=(Math.max(...lat)+Math.min(...lat))/2,cx=(Math.max(...lon)+Math.min(...lon))/2;
-  const scale=Math.min(600/((Math.max(...lon)-Math.min(...lon))*.88),490/(Math.max(...lat)-Math.min(...lat)),5000);
-  const xy=([y,x])=>[Math.round(370+(x-cx)*scale*.88),Math.round(330+(cy-y)*scale)];
+  const aspect=Math.max(.25,Math.cos(cy*Math.PI/180));const scale=Math.min(600/Math.max(.0001,(Math.max(...lon)-Math.min(...lon))*aspect),490/Math.max(.0001,(Math.max(...lat)-Math.min(...lat))),70000);
+  const xy=([y,x])=>[Math.round(370+(x-cx)*scale*aspect),Math.round(330+(cy-y)*scale)];
   const line=path=>path.map(xy).map(c=>c.join(",")).join(" ");
   const paths=tracks().map(({style,path})=>'<polyline points="'+line(path)+'" fill="none" stroke="'+style.color+'" stroke-width="5" stroke-dasharray="'+(style.dash||'none')+'"/>').join("");
   const used=[];
@@ -460,7 +516,7 @@ function drawFallback(){
     used.push([a,b]);
     return '<g class="pin" tabindex="0" role="button" aria-label="'+p[1]+'" data-id="'+p[0]+'"><line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+color[p[4]]+'" stroke-width="2"/><circle cx="'+a+'" cy="'+b+'" r="19" fill="'+color[p[4]]+'" stroke="white" stroke-width="2"/><text x="'+a+'" y="'+(b+6)+'" text-anchor="middle" fill="white" font-size="18" font-weight="bold">'+p[0]+'</text></g>';
   }).join("");
-  svg.innerHTML='<rect width="740" height="640" fill="#c4dfe3"/><polygon points="'+line(polygon)+'" fill="#dde4c9" stroke="#8fae9c" stroke-width="2"/><text x="20" y="32" fill="#315f68" font-size="21">经纬度示意</text><text x="660" y="32" fill="#315f68" font-size="22">N ↑</text>'+paths+html;
+  svg.innerHTML='<rect width="740" height="640" fill="#c4dfe3"/>'+(stops.every(p=>p[0]<=18)?'<polygon points="'+line(polygon)+'" fill="#dde4c9" stroke="#8fae9c" stroke-width="2"/>':'')+'<text x="20" y="32" fill="#315f68" font-size="21">经纬度示意</text><text x="660" y="32" fill="#315f68" font-size="22">N ↑</text>'+paths+html;
   svg.querySelectorAll(".pin").forEach(b=>{
     const f=()=>select(points.find(p=>p[0]===Number(b.dataset.id)),false);
     b.onclick=f;
@@ -549,7 +605,7 @@ window.addEventListener("hashchange",()=>{
   }
 });
 chooseDay(activeDay);
-if(!window.L)document.querySelector("#map-note").textContent="经纬度示意 · 海岸线简化";
-if(window.L){try{map=L.map("map",{scrollWheelZoom:false,zoomSnap:0.25});const tiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});let tileOk=0,tileErrors=0;tiles.on("tileload",()=>tileOk++).on("tileerror",()=>{if(++tileErrors>=4&&!tileOk&&map){map.remove();map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="在线底图无法加载 · 经纬度示意（海岸线简化）";}}).addTo(map);points.forEach(p=>{const icon=L.divIcon({className:"stop-pin",html:'<div class="mapicon" style="height:30px;width:30px;background:'+color[p[4]]+'">'+p[0]+'</div>',iconSize:[30,30],iconAnchor:[15,15]});markers[p[0]]=L.marker([p[2],p[3]],{icon,title:p[1],alt:p[1]}).addTo(map).bindPopup("<strong>"+p[1]+"</strong><br>"+p[5]+"<br><a href='"+nav(p)+"' target='_blank' rel='noopener'>Google Maps 导航</a>");markers[p[0]].on("click",()=>select(p,false))});map.on("moveend",spreadLabels);refresh();document.querySelector("#map-note").textContent="点击编号查看地点";}catch(e){map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="经纬度示意 · 海岸线简化";}}
+if(!window.L)document.querySelector("#map-note").textContent="经纬度示意 · 连接线并非实际路线";
+if(window.L){try{map=L.map("map",{scrollWheelZoom:false,zoomSnap:0.25});const tiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});let tileOk=0,tileErrors=0;tiles.on("tileload",()=>tileOk++).on("tileerror",()=>{if(++tileErrors>=4&&!tileOk&&map){map.remove();map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="在线底图无法加载 · 经纬度及路线示意";}}).addTo(map);points.forEach(p=>{const icon=L.divIcon({className:"stop-pin",html:'<div class="mapicon" style="height:30px;width:30px;background:'+color[p[4]]+'">'+p[0]+'</div>',iconSize:[30,30],iconAnchor:[15,15]});markers[p[0]]=L.marker([p[2],p[3]],{icon,title:p[1],alt:p[1]}).addTo(map).bindPopup("<strong>"+p[1]+"</strong><br>"+p[5]+"<br><a href='"+nav(p)+"' target='_blank' rel='noopener'>Google Maps 导航</a>");markers[p[0]].on("click",()=>select(p,false))});map.on("moveend",spreadLabels);refresh();document.querySelector("#map-note").textContent="点击编号查看地点";}catch(e){map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="经纬度示意 · 连接线并非实际路线";}}
 </script>
 </body></html>
