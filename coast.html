@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="西班牙东海岸2月6–8日自驾地图，阿利坎特、Altea白色小镇、瓦伦西亚与巴塞罗那。"><title>西班牙东海岸 · 自驾旅行地图</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{color-scheme:light;--ink:#183434;--muted:#586f6e;--ocean:#0a3f48;--paper:#f6f6f0;--line:#d7e0d9;--green:#286c56;--sand:#f6d9aa;--rust:#a25238}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.6 -apple-system,BlinkMacSystemFont,"Noto Sans SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink)}a{color:#1d655b;text-underline-offset:4px}button{font:inherit;cursor:pointer}header{background:var(--ocean);color:#f0f2ed;padding:32px max(24px,calc((100vw - 1120px)/2)) 30px;position:relative;overflow:hidden}header:after{content:"";position:absolute;inset:auto -5% -85% 45%;width:70%;aspect-ratio:1;border:1px solid #e0ce9f40;border-radius:50%;box-shadow:0 0 0 24px #e0ce9f12,0 0 0 62px #e0ce9f0e,0 0 0 108px #e0ce9f0a;pointer-events:none}.brand{font:600 13px/1.4 system-ui;letter-spacing:.24em;text-transform:uppercase;color:#ebc991}h1{margin:14px 0 4px;line-height:1.1;font-size:clamp(34px,6vw,66px);letter-spacing:-.03em}header p{margin:10px 0;color:#d0e2df;max-width:660px}nav{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}nav a{color:#fff;text-decoration:none;border-bottom:1px solid #9bc5bc;padding:5px 0}nav a:hover{color:#efcc98}main{max-width:1160px;margin:auto;padding:28px 20px 60px}section{margin-bottom:40px;scroll-margin-top:14px}h2{font-size:clamp(23px,3vw,32px);line-height:1.3;margin:0 0 7px}h3{margin:0 0 6px;font-size:19px}p{margin:0 0 12px}.sub{color:var(--muted);margin-bottom:15px}.mapgrid{display:grid;grid-template-columns:minmax(0,2.4fr) minmax(250px,1fr);gap:12px}.mapwrap{min-width:0;position:relative;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#c4dfe3;min-height:530px}#map{width:100%;height:100%;min-height:530px;z-index:1}#fallback{width:100%;height:100%;position:absolute;inset:0}#map:not(.leaflet-container){display:none}#map-note{position:absolute;z-index:2;bottom:8px;left:9px;background:#fffdf6e8;border-radius:6px;padding:4px 8px;font-size:12px;pointer-events:none}.sidebar{border:1px solid var(--line);background:#fff;border-radius:16px;padding:12px;max-height:530px;overflow:auto}.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.filters button,.reset{border:1px solid #b9cbc5;padding:6px 11px;border-radius:30px;color:#215449;background:#fff;font-size:14px}.filters button[aria-pressed=true]{background:#205f50;color:white;border-color:#205f50}.loc{display:block;text-align:left;background:#fff;border:none;border-bottom:1px solid #e4e9e2;padding:9px 6px;color:var(--ink);width:100%}.loc:hover,.loc.selected{background:#ecf4ec}.loc strong{font-size:15px;display:block}.loc span{font-size:13px;color:var(--muted)}.badge{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;font-size:13px;color:white;font-weight:700;margin-right:6px;vertical-align:middle}.mapicon{border-radius:50%;border:2px solid #fff;box-shadow:0 2px 5px #0005;display:grid;place-items:center;color:white;font-size:14px;font-weight:800}.detail{margin-top:12px;border-left:4px solid #286c56;padding:14px 17px;background:#fff;border-radius:0 8px 8px 0;min-height:94px}.detail a{display:inline-block;margin-right:14px}.tablewrap{overflow-x:auto;max-width:100%;border:1px solid var(--line);background:#fff;border-radius:12px}table{width:100%;border-collapse:collapse;text-align:left;min-width:520px}th,td{padding:11px 14px;border-bottom:1px solid #e3e9e1}th{font-size:14px;color:#fff;background:#285d56}tbody tr:last-child td{border-bottom:none}tbody tr:nth-child(even){background:#f5f8f3}.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.day{border:1px solid var(--line);border-radius:14px;background:#fff;padding:20px;position:relative}.day{grid-column:1/-1;scroll-margin-top:12px;min-width:0}#feb03,#feb05{border-color:#83b09a}.schedule{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 24px}.schedule strong{display:block;color:var(--green)}.masca-note p{margin:6px 0 10px}#feb04{border-color:#dfc9a9}.date{font-size:14px;letter-spacing:.12em;font-weight:700;color:var(--rust);margin:0 0 6px}.day ul{padding-left:21px;margin:8px 0 12px}.day li{margin:5px 0}.tag{display:inline-block;border-radius:20px;background:#e1eee5;color:#255141;padding:4px 10px;font-size:14px;margin:0 0 8px}.info{background:#e6eee7;padding:16px 20px;border-radius:12px;margin-top:14px}.hotels{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.hotel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.links{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.links a{background:#fff;border:1px solid var(--line);padding:12px 15px;border-radius:8px;text-decoration:none}.links a:hover{border-color:#286c56}footer{border-top:1px solid var(--line);padding-top:14px;color:var(--muted);font-size:14px}.leaflet-popup-content{font-size:14px;line-height:1.5}.leaflet-popup-content strong{font-size:15px}.leaflet-popup-content a{color:#256651}.pin{cursor:pointer}.pin:focus-visible{outline:2px solid #0a3f48}
+.day h3{font-size:clamp(1.2rem,2.8vw,1.55rem);line-height:1.4}
+.day .date{letter-spacing:.07em}.day .tag+.tag{margin-left:4px}
+.trip-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 15px;margin:12px 0}
+.trip-links a{font-size:.94rem;font-weight:600}
+.trip-links a:first-child{background:#205f50;color:white;padding:8px 14px;text-decoration:none;border-radius:8px}
+.trip-links a:first-child:hover{background:#103f36}
+.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#cfded5;border:1px solid #cfded5;border-radius:12px;overflow:hidden;margin:12px 0}
+.stages div{padding:14px 16px;background:#f0f6f0}
+.stages b{display:block;color:#1c5647;margin-bottom:4px;font-size:1.05rem}
+.stages span{font-size:.93rem;color:#334f4b}
+#feb04 .stages{border-color:#e6d6bc;background:#e6d6bc}
+#feb04 .stages div{background:#fcf6eb}
+#feb04 .stages b{color:#894329}
+.day .info p{margin:5px 0 10px}
+.day .info p:last-child{margin-bottom:0}
+.day .schedule{list-style:none;padding:0;gap:12px 24px;margin:18px 0 12px}
+.day .schedule li{padding:10px 0 0;border-top:1px solid #dbe4df;margin:0}
+.schedule strong{font-variant-numeric:tabular-nums;margin-bottom:3px}
+.mapicon{position:relative}
+.leader{position:absolute;left:15px;top:14px;height:2px;transform-origin:0 50%;box-shadow:0 0 0 1px white;pointer-events:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+.date-picker{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}
+.date-picker button{display:flex;gap:10px;align-items:center;justify-content:center;min-height:58px;border-radius:10px;background:#fff;border:1px solid #bccfc6;color:#214d46;padding:9px 4px;line-height:1.35;transition:background .15s}
+.date-picker button strong{font-weight:650;font-size:1.02rem;white-space:nowrap;font-variant-numeric:tabular-nums}
+.date-picker button span{font-size:.93rem;color:#4c6b67}
+.date-picker button:hover,.airport-choice button:hover,.filters button:hover{border-color:#226857;background:#ecf3ec}
+.date-picker button[aria-pressed=true]{background:#145348;border-color:#145348;color:white}
+.date-picker button[aria-pressed=true] span{color:#ffdea2}
+button:focus-visible,a:focus-visible{outline:3px solid #bf662e;outline-offset:3px}
+#trip-note,.route-heading{display:flex;align-items:center;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;margin:14px 0}
+.journey{display:grid;gap:4px}
+.journey strong,.route-heading h3{font-size:1.16rem;line-height:1.4;margin:0}
+.trip-jumps{display:flex;gap:16px;align-items:center;font-weight:600;font-size:.94rem;white-space:nowrap}
+.trip-jumps a{padding:4px 0}
+#trip-key{display:flex;align-items:center;gap:4px 14px;flex-wrap:wrap;font-size:.91rem;color:#4b6360}
+#trip-key span{display:inline-flex;align-items:center;gap:6px}
+#trip-key i{width:22px;border-top:3px solid var(--stroke)}
+#trip-key .other{border-top-style:dashed}
+.airport-choice{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:12px 0;color:#344f4c;font-size:.92rem}
+.airport-choice button{background:white;border:1px solid #b7cbc6;border-radius:8px;padding:6px 12px;color:#1d584e;line-height:1.5}
+.airport-choice button[aria-pressed=true]{background:#dcece3;border-color:#276756;box-shadow:inset 0 0 0 1px #276756;color:#144b40;font-weight:600}
+.airport-choice small{color:var(--muted);font-size:.875rem}
+.filters{padding-top:10px;border-top:1px solid #d7e0d9;align-items:center}
+.filters button{background:transparent;padding:5px 12px}
+.filters .reset{border:none;text-decoration:underline;text-underline-offset:4px;margin-left:auto}
+#map-note{bottom:24px}.mapwrap .leaflet-control-attribution{font-size:11px}
+#route-tip{font-size:.94rem;line-height:1.6;color:#395953;margin:12px 0 0;border-left:3px solid #928064;padding:3px 12px}
+#routes td:first-child{font-weight:550}
+#routes td:nth-child(2){color:#1c6256}
+#routes th:not(:first-child),#routes td:nth-child(3){white-space:nowrap}
+#routes td{font-variant-numeric:tabular-nums}
+#routes table{min-width:0}
+#routes .tablewrap{overflow:hidden}
+#routes tr:nth-child(odd){background:#fff}
+#routes tr:nth-child(even){background:#f3f7f3}
+@media(max-width:950px){
+ .date-picker button{flex-direction:column;gap:3px}
+}
+@media(max-width:740px){
+ .date-picker{gap:5px;margin:10px 0 14px}
+ .date-picker button{border-radius:8px;padding:9px 1px;min-height:61px}
+ .date-picker button strong{font-size:.95rem}
+ .date-picker button span{font-size:.875rem}
+ .filters{gap:6px}
+ .filters button{padding:6px 10px}
+ .filters .reset{margin-left:0}
+ .journey strong,.route-heading h3{font-size:1.08rem}
+ #trip-note,.route-heading{gap:5px;margin:10px 0 12px}
+ #trip-key{gap:5px 10px}
+ .airport-choice{gap:6px 8px}
+ .airport-choice button{padding:7px 9px;font-size:.9rem}
+ #routes table,#routebody{display:block;width:100%}
+ #routes thead{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
+ #routebody tr{display:flex;flex-wrap:wrap;align-items:baseline;gap:5px 14px;padding:13px 14px;border-bottom:1px solid var(--line)}
+ #routebody tr:last-child{border-bottom:0}
+ #routebody td{padding:0;border:none;font-size:.935rem;line-height:1.45}
+ #routebody td:first-child{flex-basis:100%;font-size:1rem;font-weight:600}
+ #routebody td:nth-child(2){font-weight:600}
+}
+@media(max-width:365px){
+ .date-picker button strong{font-size:.88rem}
+ .date-picker{gap:4px}
+ .airport-choice{gap:6px}
+ .airport-choice button{padding:6px}
+}
+/* The region buttons also serve as the marker legend. */
+.filters{padding:0;border-top:0;margin:0;gap:7px}
+.filters [data-filter]::before{content:"";display:inline-block;background:var(--dot);width:10px;height:10px;border-radius:50%;margin-right:6px;box-shadow:0 0 0 1px #fff9}
+.filters [data-filter="all"]::before{display:none}
+.filters [data-filter="teide"]{--dot:#77529d}
+.filters [data-filter="airport"]{--dot:#326e9f}
+.filters [data-filter="north"]{--dot:#a65d34}
+.filters [data-filter="coast"]{--dot:#237766}
+.mapgrid{grid-template-areas:"map list" "map details" "legend legend";grid-template-columns:minmax(0,2.2fr) minmax(280px,1fr);grid-template-rows:minmax(0,1fr) auto auto;height:590px}
+.mapwrap{grid-area:map}
+.sidebar{grid-area:list;min-height:0;max-height:none}
+.detail{grid-area:details;margin:0;border-block:1px solid var(--line);border-right:1px solid var(--line);padding:15px 16px}
+.detail h3{font-size:1.08rem}
+.detail p{font-size:.955rem;margin-bottom:8px}
+.detail a{font-size:.94rem}
+.filters{grid-area:legend}
+@media(max-width:840px){
+  .mapgrid{height:auto;grid-template-columns:1fr;grid-template-rows:auto;grid-template-areas:"map" "legend" "list" "details"}
+  .mapwrap,#map{min-height:380px;height:clamp(380px,52svh,460px)}
+  .sidebar{max-height:245px}
+  .filters{gap:6px}
+  .filters button{padding:5px 8px}
+  .filters .reset{margin-left:0}
+  .journey{gap:6px}
+  .airport-choice{margin:10px 0 12px}
+  #trip-key{font-size:.88rem}
+}
+@media print{.date-picker button:not([aria-pressed=true]),.trip-jumps,.airport-choice button[aria-pressed=false]{display:none}}
+@media(max-width:740px){header{padding:28px 20px 22px}main{padding:20px 14px 40px}.mapgrid{grid-template-columns:1fr}.mapwrap,#map{height:430px;min-height:430px}.sidebar{max-height:245px}.days,.hotels,.links,.schedule,.stages{grid-template-columns:1fr}.stages div{padding:10px 12px}.stages b{font-size:1rem}.day .tag+.tag{margin-left:0}.trip-links{gap:11px 14px}.day .schedule{gap:11px}.day .info{padding:14px}nav{gap:8px 14px}.day{padding:16px}section{margin-bottom:30px}th,td{padding:9px 11px}}
+@media print{header{background:#fff;color:#183434;padding:10px 0}header p,.brand{color:#183434}nav,.filters,.reset{display:none}.mapgrid{grid-template-columns:2fr 1fr}.mapwrap,#map{height:350px;min-height:350px}.sidebar{max-height:350px}.days{display:block}.day{margin-bottom:16px}.schedule li,.stages,.hotel{break-inside:avoid}main{padding:0}}
+
+.date-picker{grid-template-columns:repeat(2,minmax(0,1fr))}.filters [data-filter="paris"]{--dot:#9d4362}.filters [data-filter="valencia"]{--dot:#bb7830}.filters [data-filter="barcelona"]{--dot:#426b96}.day[id="jan31"],.day[id="feb09"]{border-color:#83b09a}.mapgrid{height:590px}@media(max-width:840px){.mapgrid{height:auto}}@media(max-width:365px){.date-picker{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Destination tabs: each city has its own daily map, transit and schedule. */
+header .city-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:880px;gap:8px;margin:0 0 24px;position:relative;z-index:1}.city-tabs a{border:1px solid #80aaa2;border-radius:10px;padding:11px 12px;color:#e9f4ef;line-height:1.3;text-align:center;text-decoration:none;font-weight:650;background:#ffffff0b;display:block}.city-tabs a:hover{background:#ffffff1f;color:#fff}.city-tabs a[aria-current=page]{background:#f2dfb9;color:#153d37;border-color:#f2dfb9;box-shadow:0 1px 5px #0002}.city-tabs small{display:block;font-size:.76rem;font-weight:500;opacity:.85;margin-top:4px}header .city-tabs+[class=brand]{position:relative;z-index:1}@media(max-width:740px){header .city-tabs{margin-bottom:18px;gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}.city-tabs a{padding:9px 3px;font-size:.94rem}.city-tabs small{font-size:.71rem}}
+.filters [data-filter="alicante"]{--dot:#286c56}.filters [data-filter="coast"]{--dot:#77529d}</style>
+</head>
+<body>
+<header><nav class="city-tabs" aria-label="选择目的地"><a href="./paris.html">巴黎 <small>1/30–2/2</small></a><a href="./">特内里费 <small>2/2–2/6</small></a><a href="./coast.html" aria-current="page">西班牙东海岸 <small>2/6–2/8</small></a><a href="./barcelona.html">巴塞罗那 <small>2/8–2/10</small></a></nav><div class="brand">MEDITERRANEAN COAST · SPAIN</div><h1>西班牙东海岸<br>自驾旅行地图</h1><p>2月6–8日 · 阿利坎特 → Altea → 瓦伦西亚 → 巴塞罗那。机场取车，沿地中海向北，巴塞罗那市区还车。</p><nav aria-label="页面导航"><a href="#overview">每日路线</a><a href="#routes">交通与距离</a><a href="#itinerary">自驾行程</a><a href="#feb06">6日 · 阿利坎特</a><a href="#feb07">7日 · 瓦伦西亚</a><a href="#feb08">8日 · 巴塞罗那</a><a href="#transport-cost">交通预算</a><a href="#stay">住宿</a><a href="#book">预约入口</a></nav></header><main><section id="overview">
+<h2>每日路线</h2><p class="sub">选日期看当天路线和交通，点编号看地点详情。自驾虚线为地理路线示意，实际道路与时间以实时导航为准。</p>
+<div class="date-picker" id="map-days" role="group" aria-label="选择地图日期"></div>
+<div id="trip-note" aria-live="polite">
+  <div class="journey"><strong id="trip-title"></strong><span id="trip-key"></span></div>
+  <div class="trip-jumps"><a href="#routes">交通明细</a><a id="trip-plan" href="#feb06">当天行程</a></div>
+</div>
+<div class="airport-choice" id="map-airports" role="group" aria-label="更换地图机场" hidden></div>
+<div class="mapgrid"><div class="mapwrap"><svg id="fallback" viewBox="0 0 740 640" role="group" aria-label="东海岸地点经纬度示意图"></svg><div id="map" aria-label="东海岸交互地图"></div><div id="map-note">北 ↑ · 地图加载时显示坐标示意</div></div><div class="sidebar" id="locations" aria-label="地点列表"></div>
+<div class="filters" role="group" aria-label="按区域浏览"><button data-filter="all" aria-pressed="false">全部 12 处</button><button data-filter="alicante" aria-pressed="false">阿利坎特</button><button data-filter="valencia" aria-pressed="false">瓦伦西亚</button><button data-filter="coast" aria-pressed="false">沿途小镇</button><button data-filter="barcelona" aria-pressed="false">巴塞罗那</button><button class="reset" id="reset">重置视野</button></div>
+<div class="detail" id="detail" aria-live="polite"><h3>东海岸 · 地点详情</h3><p>点击地图或地点列表查看。</p></div>
+</div>
+</section>
+<section id="routes">
+<h2>交通与距离</h2>
+<p class="sub">车程为估算值，不含停车、等候和游览时间。</p>
+<div class="date-picker" id="route-days" role="group" aria-label="选择交通日期"></div>
+<div class="airport-choice" id="table-airports" role="group" aria-label="更换交通机场" hidden></div>
+<div class="route-heading"><h3 aria-live="polite" id="route-title"></h3><div class="trip-jumps"><a href="#overview" id="go-map">看当天地图</a><a id="go-plan" href="#feb06">当天行程</a></div></div>
+<div class="tablewrap"><table aria-labelledby="route-title"><thead><tr><th scope="col">路线</th><th scope="col">方式</th><th scope="col">距离</th><th scope="col">耗时</th></tr></thead><tbody id="routebody"></tbody></table></div>
+<p id="route-tip"></p>
+<div id="masca-transfer" hidden></div></section>
+<section id="itinerary"><h2>东海岸自驾行程 · 2月6–8日</h2><p class="sub">西班牙大陆当地时间 CET（北京时间慢7小时）；城市路线和自驾方式已确定，租车、酒店及景点订单待确认。</p><div class="days">
+<article class="day" id="feb06"><div class="date">06 FEB · 阿利坎特 · 周六</div><h3>飞抵 Alicante，取车 · 城堡 · 老城 · 海滨</h3><span class="tag">Vueling TFN 09:00 → ALC 12:55</span><span class="tag">ALC机场取车 · 阿利坎特住1晚</span><div class="trip-links"><a href="#overview" data-show="feb06">在地图上看路线</a><a href="#routes" data-show="feb06">当天交通</a><a href="./#feb06">特内里费出发详情</a></div><ul class="schedule"><li><strong>09:00–12:55　直飞</strong>TFN北机场→ALC阿利坎特；飞行2小时55分钟，大陆时间快1小时。</li><li><strong>12:55–14:00/14:30　抵达与取车</strong>领取行李、验车、确认自动挡、油量、还车地址、保险及驾照文件。预订以实际可取车时间为准。</li><li><strong>14:15–15:00　城西南机场→市中心</strong>约12公里，20–30分钟；先到酒店寄存或办理入住，停到酒店/附近正规停车场。</li><li><strong>15:00–16:45　圣巴巴拉城堡</strong>从市区步行或搭海滩侧电梯；游览城墙和海景。冬季通常10:00–18:00，以开馆公告为准。延误时优先城堡。</li><li><strong>17:00–20:00　Santa Cruz白房子老城、Explanada滨海长廊</strong>从城堡下山穿过老街走到港口，吃海鲜晚餐。住老城或滨海港口，车停好后步行游玩。</li></ul><div class="trip-links"><a href="https://alicanteturismo.com/en/santa-barbara-castle/" target="_blank" rel="noopener">城堡官方开放信息</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Alicante+Airport&amp;destination=Explanada+de+Espana+Alicante&amp;travelmode=driving" target="_blank" rel="noopener">机场到市区导航</a></div></article>
+<article class="day" id="feb07"><div class="date">07 FEB · 阿利坎特 → 瓦伦西亚 · 周日</div><h3>沿海公路 · Altea白色小镇 · 瓦伦西亚</h3><span class="tag">自驾约180–195 km · 2–2.5h纯驾驶</span><span class="tag">瓦伦西亚市区一晚</span><div class="trip-links"><a href="#overview" data-show="feb07">在地图上看路线</a><a href="#routes" data-show="feb07">当天交通</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=Alicante&amp;destination=Valencia&amp;waypoints=Altea&amp;travelmode=driving" target="_blank" rel="noopener">经Altea导航</a></div><ul class="schedule"><li><strong>08:00–08:50　早餐退房、驱车北上</strong>阿利坎特→Altea约55公里/45–55分钟。</li><li><strong>09:00–10:15　Altea白色小镇</strong>停正规停车位，步行爬上旧城区、蓝顶教堂广场，眺望地中海、喝咖啡。若时间不足或遇雨可直接去瓦伦西亚。</li><li><strong>10:15–12:15　AP-7北上瓦伦西亚</strong>约130–140公里/1小时30–45分钟，进城和停车另留缓冲；先到酒店寄存行李、停车。</li><li><strong>12:30–14:00　海鲜饭午餐</strong>体验当地Paella，下午沿图里亚河床公园散步或租自行车。</li><li><strong>14:30–17:30　图里亚公园、艺术科学城</strong>以建筑外观和水池为主；内部项目需单独购票，今天不赶馆。</li><li><strong>18:00–20:00　老城晚餐</strong>主教座堂、Plaza de la Virgen、老街。中央市场周日闭市，改到明早；住市中心、有停车场或合作车库的酒店。</li></ul><div class="info"><strong>安全与停车：</strong>小镇停留时行李不要留在可见位置；贵重物随身，停车选正规车库，优先到酒店寄存。瓦伦西亚老城步行最方便。</div><div class="trip-links"><a href="https://www.spain.info/en/route/road-trip-east-coast-spain/" target="_blank" rel="noopener">西班牙官方地中海公路旅行</a><a href="https://www.visitvalencia.com/en" target="_blank" rel="noopener">瓦伦西亚旅游官网</a></div></article>
+<article class="day" id="feb08"><div class="date">08 FEB · 瓦伦西亚 → 巴塞罗那 · 周一</div><h3>中央市场早餐 · AP-7 · 巴塞罗那还车</h3><span class="tag">自驾约350–360 km · 3.5–4h纯驾驶</span><span class="tag">建议48小时异地还车方案</span><div class="trip-links"><a href="#overview" data-show="feb08">在地图上看路线</a><a href="#routes" data-show="feb08">当天交通</a><a href="./barcelona.html#feb08">巴塞罗那下午行程</a></div><ul class="schedule"><li><strong>07:30–08:05　中央市场</strong>逛市场、早餐、丝绸交易所外观；市中心步行约5–15分钟。官方通常周一至周六 07:30–15:00，以当日公告为准。</li><li><strong>08:05–08:30　退房</strong>取车、检查行李、离开瓦伦西亚；AP-7主线北上，中途安排一次休息。</li><li><strong>08:30–13:15左右　开往 Barcelona Sants</strong>纯驾驶约3.5–4小时，叠加休息和路况；建议预约与2/6取车时间对应的48小时还车时点（车行门店营业时间也需确认），并提前确认实际车行还车位置、进城限制。若时间不够，缩短市场停留；切勿赶车。</li><li><strong>13:15–14:00　加油、验车、还车</strong>48小时方案以2/6 14:00取、2/8 14:00还为报价基准，建议在截止前完成还车；实际安排根据取车时间和租赁条款确定。</li><li><strong>15:00后　入住巴塞罗那</strong>地铁或出租车到 Eixample / 加泰罗尼亚广场酒店，傍晚看巴特罗之家、米拉之家外观。2月9日圣家堂，10日早晨离开。</li></ul><div class="info"><strong>备选停留：Peñíscola海滨城堡。</strong>这才是自驾的独特优势，但不适合硬塞进14:00还车限制。若非常想去，约09:15瓦伦西亚出发、11:00–12:30海边老城/城堡外观，15:30–16:30再抵达Sants；须先把还车时间改到下午并重新核价（可能计3天）。不改租期则走主线直达。不要把游览与48小时硬截止挤在一起。<a href="https://www.google.com/maps/dir/?api=1&amp;origin=Valencia&amp;destination=Barcelona+Sants&amp;waypoints=Peniscola&amp;travelmode=driving" target="_blank" rel="noopener">经Peñíscola导航</a> · <a href="https://www.google.com/maps/dir/?api=1&amp;origin=Valencia&amp;destination=Barcelona+Sants&amp;travelmode=driving" target="_blank" rel="noopener">直达导航</a></div></article></div></section>
+<section id="transport-cost"><h2>双人自驾交通预算</h2><p class="sub">12月29日查询的48小时历史报价，不代表预订成功；不包含岛上租车、机票行李、住宿和景点票。</p><div class="tablewrap"><table><thead><tr><th>项目</th><th>估算</th></tr></thead><tbody><tr><td>ALC机场→Barcelona Sants异地还车，自动挡</td><td>€190.31（历史报价）；含平台额外保障 €248.63</td></tr><tr><td>燃油（约550公里）</td><td>€50–60</td></tr><tr><td>两晚停车</td><td>€50–65</td></tr><tr><td>AP-7免费主线</td><td>€0；避免可选收费路段</td></tr><tr><td>还车后接驳酒店</td><td>€5–15</td></tr><tr><td><strong>大陆交通总计（不含机票）</strong></td><td><strong>约€295–330；含额外保障约€354–389</strong></td></tr></tbody></table></div><p>基于旧报价，重新选14:00以后还车、增加司机或其他保障需重新核价。另核对有效驾驶证及西班牙语官方翻译等合法文件、租车行接受条件、押金、里程、油量政策、ZBE低排放区与停车限制；平台额外保障不等于车行免押金。<a href="https://www.discovercars.com/" target="_blank" rel="noopener">租车比价</a> · <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a21" target="_blank" rel="noopener">西班牙驾照法规</a></p></section>
+<section id="stay"><h2>住宿区域建议</h2><p class="sub">两晚均待订，优先有车库/合作停车场，抵达后步行游览。</p><div class="hotels"><article class="hotel"><h3>阿利坎特 · 老城 / 港口</h3><span class="tag">2月6日一晚</span><p>住 Explanada、Postiguet 或市中心边缘，方便步行城堡、老街和海滨。提前核对车库和高度限制。</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Explanada+de+Espana+Alicante" target="_blank" rel="noopener">住宿区域定位</a></article><article class="hotel"><h3>瓦伦西亚 · 市中心</h3><span class="tag">2月7日一晚</span><p>首选 Palacio Santa Clara, Autograph Collection（万豪），官网此前列合作 LYS 车库€30/日；房价与实际停车规则待核对。步行到市场、老城。</p><a href="https://www.marriott.com/en-us/hotels/vlcak-palacio-santa-clara-autograph-collection/overview/" target="_blank" rel="noopener">酒店官网</a></article></div></section>
+<section id="book"><h2>预约与官方信息</h2><div class="links"><a href="https://www.discovercars.com/" target="_blank" rel="noopener">01　大陆异地租车</a><a href="https://alicanteturismo.com/en/santa-barbara-castle/" target="_blank" rel="noopener">02　圣巴巴拉城堡</a><a href="https://www.visitvalencia.com/en" target="_blank" rel="noopener">03　瓦伦西亚旅游</a><a href="https://www.mercadocentralvalencia.es/Mercado/PreguntasFrecuentes" target="_blank" rel="noopener">04　中央市场</a><a href="./barcelona.html" >05　巴塞罗那行程</a></div></section><footer>西班牙东海岸自驾参考指南 · 道路连线为位置示意，不是实际道路几何；里程及耗时为估算。实时导航、驾驶证件、租赁订单、景点运营与天气以官方信息为准。地图 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。</footer></main><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const points=[[1,"ALC 阿利坎特机场",38.2822,-0.5582,"alicante","2/6抵达12:55，机场取车。"],[2,"阿利坎特老城/住宿区域",38.3455,-0.4828,"alicante","2/6过夜，酒店待订。"],[3,"圣巴巴拉城堡",38.3487,-0.4787,"alicante","2/6下午；冬季通常10–18点。"],[4,"Santa Cruz 老街",38.3481,-0.4813,"alicante","城堡下山后散步。"],[5,"Explanada 滨海长廊",38.3429,-0.4831,"alicante","晚餐及海滨散步。"],[6,"Altea 白色小镇",38.5996,-0.0529,"coast","2/7早上沿途咖啡和蓝顶教堂广场。"],[7,"瓦伦西亚 Palacio Santa Clara（住宿候选）",39.4693,-0.3748,"valencia","2/7一晚，候选酒店；停车需确认。"],[8,"图里亚公园",39.4691,-0.3628,"valencia","2/7午后散步、骑车。"],[9,"艺术科学城",39.4549,-0.3505,"valencia","2/7建筑外观。"],[10,"瓦伦西亚中央市场/丝绸交易所",39.4738,-0.3799,"valencia","2/8周一早餐；周日闭市。"],[11,"Peñíscola 海滨城堡（备选）",40.3593,0.408,"coast","仅延长还车时间并重新核价才停留。"],[12,"Barcelona Sants 异地还车区域",41.3789,2.1404,"barcelona","2/8约14:00还车，实际车行门店为准。"]];
+const days={"feb06":{"day":6,"label":"阿利坎特","name":"抵达·城堡·海滨"},"feb07":{"day":7,"label":"Altea / 瓦伦西亚","name":"海岸小镇·瓦伦西亚"},"feb08":{"day":8,"label":"巴塞罗那","name":"市场·北上还车"}};
+const tripData={"feb06":{"ids":[1,2,3,4,5],"title":"ALC机场 · 老城 · 城堡 · 海滨","paths":[["drive",[1,2]],["foot",[2,3,4,5,2]]],"rows":[["ALC→市中心","自驾","约12 km","20–30分钟"],["酒店→圣巴巴拉城堡","步行/电梯","约1–2 km","20–35分钟"],["城堡→Santa Cruz→海滨","步行","约1–2 km","30–45分钟（游览另计）"]],"tip":"12:55抵达，14:00左右取车；先放行李再游览。"},"feb07":{"ids":[2,6,7,8,9,10],"title":"阿利坎特 · Altea · 瓦伦西亚","paths":[["drive",[2,6,7]],["foot",[7,8,9]],["foot",[7,10]]],"rows":[["阿利坎特→Altea","自驾","约55 km","45–55分钟"],["Altea→瓦伦西亚","自驾","约130–140 km","1小时30–45分钟"],["住宿→图里亚→艺术科学城","步行/骑行/出租车","约3–4 km","步行约45–60分钟"],["艺术科学城→老城","公交/出租车","约4 km","15–25分钟"]],"tip":"白色小镇为优先沿途停留，酒店寄存后再游览瓦伦西亚。"},"feb08":{"ids":[7,10,11,12],"title":"瓦伦西亚 · AP-7 · Barcelona Sants（还车）","paths":[["foot",[7,10,7]],["drive",[7,12]]],"rows":[["住宿→中央市场","步行","约0.5–1 km","5–15分钟"],["瓦伦西亚→Barcelona Sants","自驾","约350–360 km","3.5–4小时（不含休息）"],["Peñíscola（分支备选）","自驾停车后步行","额外绕行及停留","须先延长还车时间并重新核价"],["Sants还车→住宿区","地铁/出租车","约3 km","15–25分钟"]],"tip":"图中Peñíscola为备选地点，不在默认48小时主线；还车前留加油、验车缓冲。"}};
+const styles={"drive":{"label":"自驾方向示意","color":"#a24527","dash":"10 6"},"bus":{"label":"公交","color":"#4952a4","dash":"9 5"},"taxi":{"label":"出租车","color":"#803976","dash":"10 5"},"foot":{"label":"步行示意","color":"#126445","dash":"3 6"},"boat":{"label":"乘船示意","color":"#0959a3","dash":"8 6"},"peak":{"label":"缆车与徒步示意","color":"#684495","dash":"6 5"},"flight":{"label":"跨城飞行示意","color":"#455a9d","dash":"12 6"},"metro":{"label":"地铁/市内交通示意","color":"#9c4667","dash":"7 5"},"train":{"label":"火车示意","color":"#405f9a","dash":"8 5"}};
+const airports={};
+const coords=id=>points.find(p=>p[0]===id).slice(2,4);
+const segment=(mode,path)=>({mode,path,style:styles[mode]});
+function makeTrip(id){const t=tripData[id];const routes={feb07:[[38.3455,-0.4828],[38.46,-0.40],[38.55,-0.17],[38.5996,-0.0529],[38.70,-0.065],[38.82,-0.08],[38.97,-0.19],[39.13,-0.26],[39.28,-0.40],[39.4693,-0.3748]],feb08:[[39.4693,-0.3748],[39.64,-0.28],[39.85,-0.13],[40.04,0.05],[40.27,0.22],[40.39,0.28],[40.59,0.48],[40.81,0.63],[41.11,1.22],[41.23,1.53],[41.33,1.89],[41.3789,2.1404]]};return {...t,paths:t.paths.map(([mode,ids])=>segment(mode,mode==="drive"&&routes[id]?routes[id]:ids.map(coords)))};}
+const color={"alicante":"#286c56","valencia":"#bb7830","coast":"#77529d","barcelona":"#426b96"};const cat={"alicante":"阿利坎特","valencia":"瓦伦西亚","coast":"沿海小镇","barcelona":"巴塞罗那"};
+const nav=p=>"https://www.google.com/maps/search/?api=1&query="+p[2]+","+p[3];
+const get=id=>document.getElementById(id);
+const list=get("locations"),svg=get("fallback"),detail=get("detail");
+const dayFromHash=()=>Object.hasOwn(days,location.hash.slice(1))?location.hash.slice(1):null;
+let activeDay=dayFromHash()||"feb06",filter=activeDay,trip=makeTrip(activeDay);
+let map,markers={},routeLayer,selected=trip.ids[0];
+const dayView=()=>filter===activeDay;
+const visible=p=>filter==="all"||(dayView()?trip.ids.includes(p[0]):p[4]===filter);
+const shown=()=>dayView()?trip.ids.map(id=>points.find(p=>p[0]===id)):points.filter(visible);
+const tracks=()=>dayView()?trip.paths.filter(s=>s.path.length):[];
+const dateName=()=> (days[activeDay].month||2)+" 月 "+days[activeDay].day+" 日";
+const dateBars=[get("map-days"),get("route-days")];
+const airportBars=[get("map-airports"),get("table-airports")];
+for(const bar of dateBars){
+  const isMap=bar.id==="map-days";
+  Object.entries(days).forEach(([key,day])=>{
+    const btn=document.createElement("button");
+    btn.type="button";
+    btn.dataset.day=key;
+    if(isMap)btn.dataset.filter=key;
+    btn.setAttribute("aria-controls",isMap?"map locations routebody":"routebody map locations");
+    btn.setAttribute("aria-label",(day.month||2)+"月"+day.day+"日 · "+day.name);
+    btn.innerHTML="<strong>"+(day.month||2)+"月"+day.day+"日</strong><span>"+day.label+"</span>";
+    btn.onclick=()=>keepPosition(btn,()=>chooseDay(key));
+    bar.append(btn);
+  });
+}
+for(const bar of airportBars){
+  bar.innerHTML='<b></b><button type="button" data-airport="TFS">南机场 TFS</button><button type="button" data-airport="TFN">北机场 TFN</button><small>按机票选择，抵达与离岛可分开设置。</small>';
+  bar.querySelectorAll("button").forEach(btn=>btn.onclick=()=>{
+    if(!Object.hasOwn(airports,activeDay))return;
+    airports[activeDay]=btn.dataset.airport;
+    keepPosition(btn,()=>chooseDay(activeDay));
+  });
+}
+// Changing the day can also change the height of the map above the table.
+function keepPosition(button,action){
+  const top=button.getBoundingClientRect().top;
+  action();
+  const offset=button.getBoundingClientRect().top-top;
+  if(offset)window.scrollBy({top:offset,behavior:"instant"});
+}
+function syncButtons(){
+  document.querySelectorAll("[data-filter]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.filter===filter));
+  get("route-days").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.day===activeDay));
+  for(const bar of airportBars){
+    bar.hidden=!airports[activeDay]||(bar.id==="map-airports"&&!dayView());
+    if(bar.hidden)continue;
+    bar.querySelector("b").textContent=activeDay==="feb02"?"抵达机场":"离岛机场";
+    bar.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.airport===airports[activeDay]));
+  }
+}
+function renderTransport(){
+  get("route-title").textContent=dateName()+" · "+days[activeDay].name;
+  get("go-plan").href="#"+activeDay;
+  get("routebody").innerHTML=trip.rows.map(row=>"<tr>"+row.map(t=>"<td>"+t+"</td>").join("")+"</tr>").join("");
+  get("route-tip").textContent=trip.tip;
+  get("masca-transfer").hidden=activeDay!=="feb03";
+}
+function showDrive(){
+  get("trip-note").hidden=!dayView();
+  if(dayView()){
+    get("trip-title").textContent=trip.title;
+    get("trip-plan").href="#"+activeDay;
+    const keys=[...new Set(tracks().map(t=>t.mode))];
+    get("trip-key").innerHTML=keys.map(k=>{
+      const style=styles[k];
+      const distance=k==="drive"&&trip.distance?" "+trip.distance:"";
+      return '<span><i style="--stroke:'+style.color+'" class="'+(style.dash?'other':'')+'"></i>'+style.label+distance+'</span>';
+    }).join("")||"路线暂不可用，仍可查看地点与交通明细。";
+  }
+  if(!map)return;
+  routeLayer?.remove();
+  routeLayer=null;
+  if(!tracks().length)return;
+  const lines=[];
+  for(const {style,path} of tracks()){
+    const stroke={interactive:false,dashArray:style.dash||null,weight:4};
+    lines.push(L.polyline(path,{...stroke,color:"#fff",weight:7,opacity:0.9}),
+      L.polyline(path,{...stroke,color:style.color,opacity:0.98}));
+  }
+  routeLayer=L.layerGroup(lines).addTo(map);
+}
+function describe(p){detail.innerHTML="<h3>"+p[1]+"</h3><p>"+p[5]+"</p><a href='"+nav(p)+"' target='_blank' rel='noopener'>打开 Google Maps 定位</a>"}
+function select(p,zoom=true){selected=p[0];describe(p);renderList();if(map&&markers[p[0]]){if(zoom)map.panTo([p[2],p[3]]);markers[p[0]].openPopup();}}
+function renderList(){list.innerHTML=shown().map(p=>'<button class="loc '+(p[0]===selected?'selected':'')+'" data-id="'+p[0]+'"><strong><i class="badge" style="background:'+color[p[4]]+'">'+p[0]+'</i>'+p[1]+'</strong><span>'+cat[p[4]]+'</span></button>').join("");list.querySelectorAll("button").forEach(b=>b.onclick=()=>select(points.find(p=>p[0]===Number(b.dataset.id))));}
+function drawFallback(){
+  const stops=shown();
+  const bounds=stops.map(p=>p.slice(2,4)).concat(tracks().flatMap(t=>t.path));
+  const lat=bounds.map(p=>p[0]),lon=bounds.map(p=>p[1]);
+  const cy=(Math.max(...lat)+Math.min(...lat))/2,cx=(Math.max(...lon)+Math.min(...lon))/2;
+  const aspect=Math.max(.25,Math.cos(cy*Math.PI/180));const scale=Math.min(600/Math.max(.0001,(Math.max(...lon)-Math.min(...lon))*aspect),490/Math.max(.0001,(Math.max(...lat)-Math.min(...lat))),70000);
+  const xy=([y,x])=>[Math.round(370+(x-cx)*scale*aspect),Math.round(330+(cy-y)*scale)];
+  const line=path=>path.map(xy).map(c=>c.join(",")).join(" ");
+  const paths=tracks().map(({style,path})=>'<polyline points="'+line(path)+'" fill="none" stroke="'+style.color+'" stroke-width="5" stroke-dasharray="'+(style.dash||'none')+'"/>').join("");
+  const used=[];
+  const html=stops.map(p=>{
+    const [x,y]=xy(p.slice(2,4));
+    let a=x,b=y;
+    for(let i=0;i<32 && used.some(([u,v])=>Math.hypot(a-u,b-v)<40);i++){
+      const r=43*(1+Math.floor(i/8));
+      a=x+Math.cos(i*Math.PI/4)*r;b=y+Math.sin(i*Math.PI/4)*r;
+    }
+    used.push([a,b]);
+    return '<g class="pin" tabindex="0" role="button" aria-label="'+p[1]+'" data-id="'+p[0]+'"><line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+color[p[4]]+'" stroke-width="2"/><circle cx="'+a+'" cy="'+b+'" r="19" fill="'+color[p[4]]+'" stroke="white" stroke-width="2"/><text x="'+a+'" y="'+(b+6)+'" text-anchor="middle" fill="white" font-size="18" font-weight="bold">'+p[0]+'</text></g>';
+  }).join("");
+  svg.innerHTML='<rect width="740" height="640" fill="#c4dfe3"/>'+'<text x="20" y="32" fill="#315f68" font-size="21">经纬度示意</text><text x="660" y="32" fill="#315f68" font-size="22">N ↑</text>'+paths+html;
+  svg.querySelectorAll(".pin").forEach(b=>{
+    const f=()=>select(points.find(p=>p[0]===Number(b.dataset.id)),false);
+    b.onclick=f;
+    b.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();f()}};
+  });
+}
+// Keep the geographic anchor in place, shifting only the label when stops overlap.
+function spreadLabels(){
+  if(!map)return;
+  const used=[], size=map.getSize();
+  for(const point of shown()){
+    const marker=markers[point[0]], el=marker?.getElement();
+    if(!el)continue;
+    const anchor=map.latLngToContainerPoint(marker.getLatLng());
+    const pin=el.querySelector(".mapicon");
+    let dx=0,dy=0;
+    outer:for(const radius of [0,34,49,67,84]){
+      for(let k=0;k<12;k++){
+        const x=Math.round(radius*Math.cos(k*Math.PI/6)),y=Math.round(radius*Math.sin(k*Math.PI/6));
+        const a=anchor.x+x,b=anchor.y+y;
+        if(a<16||a>size.x-16||b<16||b>size.y-16)continue;
+        if(used.every(([u,v])=>Math.hypot(a-u,b-v)>=32)){
+          dx=x;dy=y;break outer;
+        }
+      }
+    }
+    used.push([anchor.x+dx,anchor.y+dy]);
+    pin.style.transform='translate('+dx+'px,'+dy+'px)';
+    el.querySelector('.leader')?.remove();
+    if(dx||dy){
+      const line=document.createElement('span');
+      line.className='leader';
+      line.style.backgroundColor=color[point[4]];
+      line.style.width=Math.hypot(dx,dy)+'px';
+      line.style.transform='rotate('+Math.atan2(dy,dx)+'rad)';
+      el.prepend(line);
+    }
+  }
+}
+function fit(){
+  if(!map)return;
+  const bounds=shown().map(p=>p.slice(2,4)).concat(tracks().flatMap(t=>t.path));
+  map.fitBounds(bounds,{padding:[36,36],maxZoom:13,animate:false});
+  spreadLabels();
+}
+function refresh(){
+  if(map)map.closePopup();
+  syncButtons();
+  showDrive();
+  renderList();
+  drawFallback();
+  svg.hidden=Boolean(map);
+  if(map){
+    points.forEach(p=>{
+      const layer=markers[p[0]];
+      if(visible(p)){if(!map.hasLayer(layer))layer.addTo(map)}
+      else if(map.hasLayer(layer))map.removeLayer(layer);
+    });
+    fit();
+  }
+}
+function setView(key){
+  filter=key;
+  const pick=shown()[0];
+  selected=pick[0];
+  describe(pick);
+  list.scrollTop=0;
+  refresh();
+}
+function chooseDay(key){
+  if(!Object.hasOwn(days,key))return;
+  activeDay=key;
+  trip=makeTrip(key);
+  renderTransport();
+  setView(key);
+}
+document.querySelectorAll(".filters [data-filter]").forEach(b=>b.onclick=()=>keepPosition(b,()=>setView(b.dataset.filter)));
+document.querySelectorAll("[data-show]").forEach(a=>a.addEventListener("click",()=>chooseDay(a.dataset.show)));
+get("go-map").onclick=()=>chooseDay(activeDay);
+get("reset").onclick=()=>{if(map)map.closePopup();fit()};
+window.addEventListener("hashchange",()=>{
+  const day=dayFromHash();
+  if(day && (activeDay!==day || !dayView())){
+    chooseDay(day);
+    get(day).scrollIntoView({behavior:"instant"});
+  }
+});
+chooseDay(activeDay);
+if(!window.L)document.querySelector("#map-note").textContent="经纬度示意 · 连接线并非实际路线";
+if(window.L){try{map=L.map("map",{scrollWheelZoom:false,zoomSnap:0.25});const tiles=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'});let tileOk=0,tileErrors=0;tiles.on("tileload",()=>tileOk++).on("tileerror",()=>{if(++tileErrors>=4&&!tileOk&&map){map.remove();map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="在线底图无法加载 · 经纬度及路线示意";}}).addTo(map);points.forEach(p=>{const icon=L.divIcon({className:"stop-pin",html:'<div class="mapicon" style="height:30px;width:30px;background:'+color[p[4]]+'">'+p[0]+'</div>',iconSize:[30,30],iconAnchor:[15,15]});markers[p[0]]=L.marker([p[2],p[3]],{icon,title:p[1],alt:p[1]}).addTo(map).bindPopup("<strong>"+p[1]+"</strong><br>"+p[5]+"<br><a href='"+nav(p)+"' target='_blank' rel='noopener'>Google Maps 导航</a>");markers[p[0]].on("click",()=>select(p,false))});map.on("moveend",spreadLabels);refresh();document.querySelector("#map-note").textContent="点击编号查看地点";}catch(e){map=null;svg.hidden=false;document.querySelector("#map").style.display="none";document.querySelector("#map-note").textContent="经纬度示意 · 连接线并非实际路线";}}
+
+</script></body></html>
